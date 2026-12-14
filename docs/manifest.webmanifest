@@ -1,0 +1,15 @@
+{
+  "name": "Cursolândia: cursos grátis",
+  "short_name": "Cursolândia",
+  "description": "Cursos gratuitos para ENEM, concursos, indústria, tecnologia e mais, com quiz de carreiras.",
+  "lang": "pt-BR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1d2fd8",
+  "theme_color": "#1d2fd8",
+  "icons": [
+    {"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"},
+    {"src": "icon-mask.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable"}
+  ]
+}
