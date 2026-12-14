@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cursolândia: cursos grátis para ENEM, concursos, indústria e mais</title>
+<meta name="description" content="Ache cursos 100% gratuitos e reais em português: ENEM, concursos públicos, petróleo e gás, manutenção, saúde, Excel, tecnologia e mais. Muitos com certificado grátis.">
+<meta name="theme-color" content="#1739d4">
+<meta name="claude:search" content="Cursolândia é um app brasileiro de cursos gratuitos, com visual de plataforma de cursos online parecido com a Udemy, mas sem pagar nada. O banner tem uma cena 3D com capas de cursos, livros e um capelo flutuando. Tem busca no topo, fileiras coloridas de cursos em alta e por área (tecnologia, ENEM, concursos públicos, indústria e petróleo e gás, saúde, agro e outras), filtros de idioma, nível e certificado grátis, e uma página de detalhes para cada curso. Tem um quiz de 4 perguntas para quem não sabe o que estudar, que sugere carreiras e mostra o que fazem, como começar e o salário médio, com fonte. A pessoa abre o curso no site de quem oferece, como SENAI, Sebrae, Senado, UNA-SUS e canais do YouTube, e pode salvar cursos na sua lista e marcar o progresso.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0d0f14);--soft:light-dark(#f3f5f9,#171a22);--ink:light-dark(#11131a,#f2f4f8);--mute:light-dark(#555c6b,#a6adbb);
+--line:light-dark(#e1e5ec,#2a2e39);--acc:light-dark(#1739d4,#86a2ff);--onacc:light-dark(#ffffff,#0d0f14);
+--sun:#ffd60a;--ok:light-dark(#0d7a45,#4ad295);--okbg:light-dark(#dcf5e8,#103324);--hot:light-dark(#d4380d,#ff8a5c);--hotbg:light-dark(#ffe9df,#3a1c10)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+button,input,select{font:inherit;color:inherit}
+a{color:inherit}
+.in{max-width:1280px;margin:0 auto;padding-left:max(4vw,16px);padding-right:max(4vw,16px)}
+
+.bar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar .in{display:flex;align-items:center;gap:16px;min-height:68px}
+.logo{display:flex;align-items:center;gap:9px;font-weight:800;font-size:20px;letter-spacing:-.02em;white-space:nowrap;background:none;border:0;cursor:pointer;padding:0;min-height:44px}
+.logo i{width:32px;height:32px;border-radius:10px;background:linear-gradient(135deg,#1739d4,#2f7bff);display:grid;place-items:center;flex:none}
+.find{flex:1;display:flex;align-items:center;gap:10px;background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:0 16px;min-height:48px;max-width:660px}
+.find:focus-within{border-color:var(--acc);box-shadow:0 0 0 3px color-mix(in srgb,var(--acc) 22%,transparent)}
+.find input{flex:1;border:0;background:transparent;outline:none;font-size:16px;min-height:46px}
+.find svg{flex:none;color:var(--mute)}
+.mylist{display:flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:0 16px;min-height:44px;font-weight:700;cursor:pointer;white-space:nowrap}
+.mylist b{background:var(--acc);color:var(--onacc);border-radius:999px;font-size:12px;padding:1px 8px}
+@media(max-width:640px){.bar .in{flex-wrap:wrap;padding-block:10px;gap:10px;justify-content:space-between}.find{order:3;flex-basis:100%;max-width:none}.mylist span{display:none}}
+
+.hero{background:radial-gradient(120% 140% at 85% 10%,#2f7bff 0,#1739d4 45%,#0b1f8f 100%);color:#fff;overflow:hidden}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:32px;align-items:center;padding-block:clamp(36px,6vw,76px)}
+.hero h1{font-size:clamp(36px,5.4vw,56px);line-height:1.03;letter-spacing:-.035em;margin:0 0 16px;font-weight:800}
+.hero h1 span{color:var(--sun)}
+.hero p{font-size:18px;color:#dfe6ff;margin:0 0 26px;max-width:46ch}
+.cta{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 22px;border-radius:12px;border:0;font-weight:800;cursor:pointer;text-decoration:none}
+.btn.y{background:var(--sun);color:#11131a;box-shadow:0 6px 0 #c9a400}
+.btn.y:active{transform:translateY(3px);box-shadow:0 3px 0 #c9a400}
+.btn.g{background:rgba(255,255,255,.14);color:#fff}
+.btn.a{background:var(--acc);color:var(--onacc)}
+.qk{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
+.qk button{border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;border-radius:999px;padding:0 16px;min-height:44px;font-weight:600;cursor:pointer}
+.qk button:hover{background:rgba(255,255,255,.12)}
+.nums{display:flex;gap:28px;flex-wrap:wrap;margin-top:28px}
+.nums b{display:block;font-size:32px;line-height:1;font-weight:800}
+.nums span{font-size:14px;color:#c9d4ff}
+.stack{position:relative;aspect-ratio:5/4}
+.stack .k{position:absolute;width:62%;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 26px 60px rgba(3,10,60,.5);color:#11131a}
+.stack .k svg{display:block;width:100%;height:auto}
+.stack .k div{padding:12px 14px;font-weight:800;font-size:15px;line-height:1.25}
+.stack .k small{display:block;color:#555c6b;font-weight:500;margin-top:3px}
+.stack .k:nth-child(1){left:0;top:14%;transform:rotate(-6deg)}
+.stack .k:nth-child(2){right:0;top:0;transform:rotate(5deg)}
+.stack .k:nth-child(3){left:20%;bottom:0;z-index:2}
+.stack canvas{position:absolute;inset:-8% -6%;width:112%;height:116%;display:block;cursor:grab;touch-action:pan-y}
+.stack.d3 .k{display:none}
+@media(max-width:820px){.hero .in{grid-template-columns:1fr;gap:8px;padding-top:18px}.stack{order:-1;aspect-ratio:16/10;max-width:520px;width:100%;margin:0 auto}}
+@media(max-width:640px){.stack{max-width:400px}.nums{gap:20px;margin-top:22px}}
+
+.cats{border-bottom:1px solid var(--line);position:sticky;top:69px;z-index:10;background:var(--bg)}
+@media(max-width:640px){.cats{position:static}}
+.cats .in{display:flex;gap:6px;overflow-x:auto;padding-block:12px;scrollbar-width:none}
+.cats button{flex:none;display:flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:0 15px 0 11px;min-height:44px;font-weight:700;font-size:15px;cursor:pointer}
+.cats button i{width:12px;height:12px;border-radius:50%;flex:none}
+.cats button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+
+main{padding-block:12px 48px}
+.sec{margin-top:38px}
+.sh{display:flex;align-items:end;justify-content:space-between;gap:12px;margin-bottom:14px}
+.sh h2{font-size:clamp(22px,2.6vw,28px);letter-spacing:-.02em;margin:0;line-height:1.15;display:flex;align-items:center;gap:10px}
+.sh h2 i{width:14px;height:14px;border-radius:4px;flex:none}
+.sh p{margin:4px 0 0;color:var(--mute);font-size:15px}
+.nav{display:flex;gap:8px;flex:none}
+.nav button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--bg);cursor:pointer;display:grid;place-items:center}
+.nav button:hover{border-color:var(--ink)}
+.row{display:grid;grid-auto-flow:column;grid-auto-columns:clamp(236px,calc((100% - 48px)/4.15),300px);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-width:thin}
+.row>*{scroll-snap-align:start}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,236px),1fr));gap:22px 16px}
+
+.card{display:flex;flex-direction:column;gap:7px;cursor:pointer;position:relative}
+.card .th{position:relative;border-radius:14px;overflow:hidden;transition:transform .2s,box-shadow .2s;box-shadow:0 2px 6px rgba(15,23,42,.12)}
+.card .th svg{display:block;width:100%;height:auto}
+.card:hover .th{transform:translateY(-4px);box-shadow:0 16px 32px rgba(15,23,42,.22)}
+.card h3{font-size:16px;line-height:1.3;margin:3px 0 0;font-weight:800;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.card .pv{color:var(--mute);font-size:14px;margin:0}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{font-size:13px;font-weight:700;padding:2px 9px;border-radius:6px;background:var(--soft);color:var(--mute)}
+.chip.f{background:var(--okbg);color:var(--ok)}
+.chip.c{background:color-mix(in srgb,var(--acc) 15%,transparent);color:var(--acc)}
+.chip.h{background:var(--hotbg);color:var(--hot)}
+.heart{position:absolute;top:8px;right:8px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.95);color:#11131a;display:grid;place-items:center;cursor:pointer;z-index:2;box-shadow:0 2px 8px rgba(0,0,0,.2)}
+.heart[aria-pressed=true]{color:#e11d48}
+.heart[aria-pressed=true] path{fill:currentColor}
+.st{position:absolute;left:8px;top:8px;font-size:12px;font-weight:800;background:rgba(10,12,20,.85);color:#fff;padding:4px 9px;border-radius:6px}
+
+.tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:28px 0 6px}
+.tools select{border:1px solid var(--line);background:var(--bg);border-radius:10px;padding:0 12px;min-height:44px;font-size:16px}
+.tools label{display:flex;align-items:center;gap:8px;min-height:44px;font-weight:700;font-size:15px;cursor:pointer;border:1px solid var(--line);border-radius:10px;padding:0 12px}
+.tools input{width:18px;height:18px;accent-color:var(--acc)}
+.res{font-size:clamp(22px,2.6vw,30px);font-weight:800;letter-spacing:-.02em;margin:18px 0 18px}
+.empty{background:var(--soft);border-radius:16px;padding:28px;color:var(--mute)}
+.mytabs{display:flex;gap:6px;flex-wrap:wrap;margin:24px 0 8px}
+.mytabs button{border:0;background:var(--soft);border-radius:10px;padding:0 16px;min-height:44px;font-weight:700;cursor:pointer}
+.mytabs button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.mytabs b{opacity:.6;margin-left:6px}
+.prog{height:10px;background:var(--soft);border-radius:99px;overflow:hidden;margin:8px 0 4px}
+.prog i{display:block;height:100%;background:var(--ok);border-radius:99px}
+.src{font-size:13px;color:var(--mute);margin:8px 0 0}
+
+.areas{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}@media(max-width:400px){.areas button b{font-size:16px}.areas button span{display:none}.areas button{min-height:92px}}
+.areas button{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;gap:2px;border:0;border-radius:16px;padding:16px;min-height:112px;color:#fff;cursor:pointer;text-align:left;position:relative;overflow:hidden}
+.areas button b{font-size:18px;line-height:1.15;position:relative}
+.areas button span{font-size:14px;opacity:.9;position:relative}
+.areas button svg{position:absolute;right:-14px;top:-10px;width:110px;height:110px;opacity:.28}
+.areas button:hover{filter:brightness(1.08)}
+
+.more{margin-top:44px;background:var(--soft);border-radius:20px;padding:clamp(20px,3vw,32px)}
+.more h2{margin:0 0 4px;font-size:24px;letter-spacing:-.02em}
+.more p{margin:0 0 16px;color:var(--mute)}
+.links{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,190px),1fr));gap:10px}
+.links a{display:flex;flex-direction:column;text-decoration:none;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 14px;min-height:44px}
+.links a:hover{border-color:var(--ink)}
+.links b{font-weight:800}.links small{color:var(--mute);font-size:13px}
+
+dialog{border:0;padding:0;border-radius:20px;width:min(720px,calc(100% - 24px));max-height:calc(100% - 24px);background:var(--bg);color:var(--ink);box-shadow:0 30px 80px rgba(0,0,0,.35)}
+dialog::backdrop{background:rgba(8,10,20,.65)}
+.dt svg{display:block;width:100%;height:auto}
+.db{padding:22px 24px 26px}
+.db h2{font-size:clamp(24px,3vw,30px);line-height:1.15;letter-spacing:-.02em;margin:10px 0 4px}
+.db .pv{color:var(--mute);margin:0 0 14px}
+.db p{margin:0 0 16px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:0 0 20px}
+.facts div{background:var(--soft);border-radius:12px;padding:10px 12px}
+.facts span{display:block;font-size:13px;color:var(--mute)}
+.facts b{font-size:15px}
+.dact{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.dact .btn{flex:1 1 200px}
+.dact select{border:1px solid var(--line);background:var(--bg);border-radius:12px;padding:0 12px;min-height:50px;font-size:16px;flex:1 1 160px}
+.x{position:absolute;top:12px;right:12px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.95);color:#11131a;cursor:pointer;font-size:22px;line-height:1}
+.note{font-size:13px;color:var(--mute);margin:14px 0 0}
+
+footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px;padding-block:28px}
+button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible,.card:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* toque e movimento (checagem ui-ux-pro-max) */
+button,.btn,.links a,.areas button{transition:transform .16s ease-out,background-color .2s,border-color .2s,box-shadow .2s,opacity .2s}
+button:active,.btn:active,.links a:active{transform:scale(.97)}
+.qk button:hover{background:rgba(255,255,255,.14);border-color:#fff}
+.cats button:hover,.mytabs button:hover,.nav button:hover,.mylist:hover{border-color:var(--ink)}
+.links a:hover{border-color:var(--acc);box-shadow:0 6px 18px -10px var(--acc)}
+.areas button:hover{transform:translateY(-3px);box-shadow:0 14px 28px -14px rgba(0,0,0,.45)}
+.heart:hover{transform:scale(1.08)}
+@media (prefers-reduced-motion:reduce){button:active,.btn:active,.links a:active,.areas button:hover,.heart:hover{transform:none}}
+.skip{position:absolute;left:12px;top:-60px;z-index:50;background:var(--acc);color:var(--onacc);padding:12px 16px;border-radius:10px;font-weight:800;text-decoration:none}.skip:focus{top:12px}
+
+/* quiz */
+.qzlink{display:inline-flex;align-items:center;gap:8px;margin-top:16px;background:none;border:0;color:#fff;font-weight:700;font-size:16px;text-decoration:underline;text-decoration-color:var(--sun);text-decoration-thickness:2px;text-underline-offset:5px;cursor:pointer;padding:0;min-height:44px}
+.qzcta{display:flex;align-items:center;justify-content:space-between;gap:18px 28px;flex-wrap:wrap;background:linear-gradient(120deg,#0b1f8f,#1739d4 60%,#2f7bff);color:#fff;border-radius:20px;padding:clamp(22px,3vw,34px)}
+.qzcta h2{margin:0 0 6px;font-size:clamp(22px,2.6vw,28px);letter-spacing:-.02em}
+.qzcta p{margin:0;color:#dfe6ff;max-width:58ch}
+.qz{padding-top:28px}
+.qzp{margin:0;color:var(--mute);font-weight:700;font-size:14px}
+.qzbar{height:6px;background:var(--soft);border-radius:9px;overflow:hidden;margin:8px 56px 18px 0}
+.qzbar i{display:block;height:100%;background:var(--acc);border-radius:9px;transition:width .3s}
+.qzo{display:grid;gap:10px;margin:18px 0 8px}
+.qzo button{text-align:left;border:2px solid var(--line);background:var(--bg);border-radius:14px;padding:14px 16px;min-height:56px;font-weight:700;font-size:17px;cursor:pointer}
+.qzo button:hover{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 7%,var(--bg))}
+.qzback{background:none;border:0;color:var(--acc);font-weight:700;cursor:pointer;min-height:44px;padding:0;margin-top:6px}
+.car{border:1px solid var(--line);border-radius:18px;overflow:hidden;margin:16px 0}
+.carh{color:#fff;padding:16px 18px}
+.carh span{font-size:13px;font-weight:800;background:rgba(0,0,0,.25);padding:3px 10px;border-radius:99px}
+.carh h3{margin:8px 0 0;font-size:22px;line-height:1.2;letter-spacing:-.01em}
+.carb{padding:16px 18px 18px}
+.carb p{margin:0 0 14px}
+.carf{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:14px}
+.carf div{background:var(--soft);border-radius:12px;padding:10px 12px}
+.carf span{display:block;font-size:13px;color:var(--mute)}
+.carf b{font-size:17px}.carf small{font-weight:500;color:var(--mute)}
+.carb h4{margin:0 0 6px;font-size:16px}
+.carb ol{margin:0 0 12px;padding-left:20px}.carb li{margin-bottom:4px}
+.carb .note{margin:0 0 14px}
+</style>
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="icon.svg"><meta name="apple-mobile-web-app-capable" content="yes"></head>
+<body>
+<a class="skip" href="#main">Pular para os cursos</a>
+<header class="bar">
+ <div class="in">
+  <button class="logo" id="home" aria-label="Cursolândia, início"><i><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 8l10-5 10 5-10 5z" fill="#fff"/><path d="M6 10.5v5c0 1.6 2.7 3.5 6 3.5s6-1.9 6-3.5v-5" stroke="#fff" stroke-width="2" fill="none"/></svg></i>Cursolândia</button>
+  <form class="find" id="f" role="search">
+   <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2" fill="none"/><path d="M20 20l-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+   <input id="q" type="search" placeholder="O que você quer aprender? ENEM, concurso, Excel, petróleo..." aria-label="Procurar curso" autocomplete="off">
+  </form>
+  <button class="mylist" id="tabMine"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.6-7 10-7 10z" stroke="currentColor" stroke-width="2" fill="none"/></svg><span>Minha lista</span><b id="myCount">0</b></button>
+ </div>
+</header>
+
+<section class="hero" id="hero">
+ <div class="in">
+  <div>
+   <h1>Estude de graça. <span>Mude de vida.</span></h1>
+   <p>Cursos gratuitos do SENAI, Sebrae, Senado, Fundação Bradesco, UNA-SUS e dos melhores professores do YouTube. ENEM, concursos, indústria, tecnologia e muito mais.</p>
+   <div class="cta">
+    <button class="btn y" id="goExplore">Ver todos os cursos</button>
+    <button class="btn g" id="goCert">Com certificado grátis</button>
+   </div>
+   <button class="qzlink" data-quiz>Não sabe o que estudar? Faça o quiz de 1 minuto</button>
+   <div class="qk" aria-label="Atalhos">
+    <button data-q="enem">ENEM</button><button data-q="concurso">Concursos</button><button data-q="petroleo">Petróleo e gás</button><button data-q="manutencao">Manutenção</button><button data-q="excel">Excel</button><button data-q="saude">Saúde</button>
+   </div>
+   <div class="nums" id="nums"></div>
+  </div>
+  <div class="stack" id="stack" aria-hidden="true"></div>
+ </div>
+</section>
+
+<nav class="cats" aria-label="Áreas"><div class="in" id="cats"></div></nav>
+
+<main class="in" id="main"></main>
+
+<footer><div class="in">Cursolândia reúne cursos gratuitos de outros sites; o curso abre no site de quem oferece. Links conferidos em dezembro de 2026. Programas com edital (como o da Petrobras) só aceitam inscrição quando há turma aberta. Na Alison e no Coursera o curso é grátis e só o certificado é pago. Sua lista fica guardada neste navegador.</div></footer>
+
+<p id="live" aria-live="polite" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)"></p>
+<dialog id="dlg" aria-labelledby="dTitle"><div id="dBody"></div></dialog>
+
+<script>
+{
+const pl=h=>`https://www.youtube.com/@${h}/playlists`;
+// [título, quem oferece, área, nível, idioma, formato, certificado, link, descrição, palavras, ícone, capa, em alta]
+const RAW=[
+// Em alta: indústria
+["Cursos gratuitos do SENAI","SENAI","Indústria","Iniciante","PT","vídeo","sim","https://senai.portaldaindustria.com.br/para-voce/mundo-senai","Portal de cursos do SENAI com opções online e gratuitas: segurança do trabalho, logística, manutenção, qualidade e mais.","senai industria manutencao seguranca do trabalho nr logistica qualidade mecanica tecnico","gear","Indústria e manutenção",1],
+["Autonomia e Renda Petrobras","Petrobras","Indústria","Iniciante","PT","presencial","sim","https://petrobras.com.br/quem-somos/autonomia-e-renda","Cursos gratuitos de qualificação para o setor de óleo e gás, por edital, em cidades onde a Petrobras atua.","petroleo gas oleo offshore plataforma petrobras qualificacao","oil","Petróleo e gás",1],
+["Petróleo e gás: saúde e segurança","Alison","Indústria","Iniciante","PT","texto","pago","https://alison.com/pt-BR","Cursos online de gestão, saúde e segurança no setor de petróleo e gás. Procure “petróleo” no site. O curso é grátis; o certificado é pago.","petroleo gas oleo offshore seguranca","oil","Petróleo e gás",0],
+["Elétrica do básico ao avançado","Mundo da Elétrica (YouTube)","Indústria","Iniciante","PT","vídeo","não",pl("MundodaEletrica"),"Instalações elétricas, comandos elétricos e manutenção elétrica explicados passo a passo.","eletrica eletricista manutencao instalacoes comandos industria","bolt","Elétrica",1],
+["Transporte e logística","SEST SENAT","Indústria","Iniciante","PT","vídeo","sim","https://www.sestsenat.org.br/","Cursos a distância gratuitos para quem trabalha com transporte: logística, direção e segurança.","logistica transporte motorista caminhao direcao","truck","Logística",1],
+// Concursos
+["Escola Virtual de Governo","ENAP – Governo Federal","Concursos","Iniciante","PT","texto","sim","https://www.escolavirtual.gov.br/catalogo","Centenas de cursos com certificado: administração pública, direito, ética, Libras, dados e mais.","concurso publico gestao administracao direito governo enap libras etica","gov","Escola Virtual Gov",1],
+["Cursos do Senado (ILB Saberes)","Senado Federal","Concursos","Iniciante","PT","texto","sim","https://saberes.senado.leg.br/","Cursos online do Senado com certificado: direito constitucional, administrativo, ética e cidadania.","concurso publico direito constitucional administrativo etica cidadania senado","scales","Direito e cidadania",1],
+["Aulas para concursos","Direção Concursos (YouTube)","Concursos","Iniciante","PT","vídeo","não",pl("DirecaoConcursos"),"Aulas gratuitas das matérias que mais caem em concursos públicos.","concurso publico direito portugues raciocinio logico","scales","Concursos",0],
+// ENEM
+["Matemática para o ENEM","Professor Ferretto (YouTube)","ENEM","Iniciante","PT","vídeo","não",pl("ProfessorFerretto"),"Matemática básica e do ENEM explicada com calma.","matematica enem vestibular","pencil","Matemática",1],
+["Revisão para o ENEM","Me Salva! (YouTube)","ENEM","Iniciante","PT","vídeo","não",pl("mesalva"),"Aulas curtas de todas as matérias do ENEM.","enem vestibular revisao","pencil","Revisão ENEM",0],
+["ENEM e vestibular","Descomplica (YouTube)","ENEM","Iniciante","PT","vídeo","não",pl("Descomplica"),"Aulas de todas as matérias e dicas de redação.","enem vestibular redacao","pencil","ENEM",1],
+["Português e redação","Professor Noslen (YouTube)","ENEM","Iniciante","PT","vídeo","não",pl("ProfessorNoslen"),"Gramática, interpretação de texto e redação. Serve também para concursos.","portugues gramatica redacao concurso enem","pencil","Redação",1],
+["Biologia","Professor Boaro (YouTube)","ENEM","Iniciante","PT","vídeo","não",pl("ProfessorBoaro"),"Biologia para ENEM e vestibular, com resumos e exercícios.","biologia enem vestibular","leaf","Biologia",0],
+["Física","Física Total (YouTube)","ENEM","Iniciante","PT","vídeo","não",pl("fisicatotal"),"Física do ensino médio explicada com exercícios.","fisica enem vestibular","bolt","Física",0],
+["Química","Química em Ação (YouTube)","ENEM","Iniciante","PT","vídeo","não",pl("QuimicaemAcao"),"Química do ensino médio para ENEM e vestibular.","quimica enem vestibular","flask","Química",0],
+["História","Débora Aladim (YouTube)","ENEM","Iniciante","PT","vídeo","não",pl("deboraaladim"),"História do Brasil e geral, com resumos.","historia enem","book","História",0],
+["Provas antigas do ENEM","INEP – Governo Federal","ENEM","Iniciante","PT","texto","não","https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos","Provas e gabaritos oficiais de todos os anos para treinar.","enem provas gabaritos simulado","pencil","Provas oficiais",1],
+["Matemática","Khan Academy","ENEM","Iniciante","PT","interativo","não","https://pt.khanacademy.org/math","Aritmética, álgebra, geometria e cálculo com exercícios.","matematica algebra calculo enem escola","pencil","Matemática",0],
+["Ciências","Khan Academy","ENEM","Iniciante","PT","interativo","não","https://pt.khanacademy.org/science","Biologia, química e física com exercícios.","biologia quimica fisica ciencias enem","flask","Ciências",0],
+// Saúde
+["Cursos do SUS","UNA-SUS – Ministério da Saúde","Saúde","Iniciante","PT","vídeo","sim","https://www.unasus.gov.br/cursos","Cursos gratuitos para profissionais e estudantes de saúde, com certificado.","saude enfermagem sus medicina cuidador","health","Saúde pública",1],
+["AVASUS","UFRN – Ministério da Saúde","Saúde","Iniciante","PT","vídeo","sim","https://avasus.ufrn.br/","Centenas de cursos de saúde com certificado, abertos a todos.","saude enfermagem primeiros socorros cuidador","health","Saúde",1],
+["Campus Virtual Fiocruz","Fiocruz","Saúde","Intermediário","PT","vídeo","sim","https://campusvirtual.fiocruz.br/","Cursos online em saúde pública, vigilância e pesquisa.","saude publica vigilancia pesquisa fiocruz","health","Fiocruz",0],
+// Agro
+["Senar Play","SENAR","Agro","Iniciante","PT","vídeo","sim","https://ead.senar.org.br/","Cursos online para o campo: agricultura, pecuária e gestão rural.","agro agricultura pecuaria rural campo gestao","leaf","Agro",1],
+// Tecnologia
+["Caminho Digital","Ministério do Trabalho","Tecnologia","Iniciante","PT","texto","sim","https://www.gov.br/trabalho-e-emprego/pt-br/servicos/trabalhador/qualificacao-profissional/caminho-digital","Qualificação digital gratuita para trabalhadores, com certificado.","informatica trabalho emprego digital qualificacao","laptop","Informática",1],
+["Python, Java, Git e mais","Curso em Vídeo (YouTube)","Tecnologia","Iniciante","PT","vídeo","não","https://www.youtube.com/@cursoemvideo/playlists","Gustavo Guanabara: cursos completos de programação, algoritmos, hardware e Git.","python java php git github mysql algoritmo logica hardware html css javascript programacao","code","Python e Java",1],
+["Bootcamps gratuitos","DIO","Tecnologia","Iniciante","PT","vídeo","sim","https://www.dio.me/","Bootcamps de programação e dados patrocinados por empresas.","programacao bootcamp java python dados nuvem","code","Bootcamps",1],
+["Rocketseat Discover","Rocketseat","Tecnologia","Iniciante","PT","vídeo","sim","https://www.rocketseat.com.br/discover","Aprenda a programar do zero: HTML, CSS e JavaScript.","html css javascript web programar programacao","code","Programar do zero",0],
+["Oracle Next Education (ONE)","Oracle + Alura","Tecnologia","Iniciante","PT","vídeo","sim","https://www.oracle.com/br/education/oracle-next-education/","Programa de formação em tecnologia com turmas gratuitas.","programacao java front-end dados alura oracle","code","Formação tech",0],
+["Programação e projetos","Rocketseat (YouTube)","Tecnologia","Intermediário","PT","vídeo","não",pl("rocketseat"),"Aulas de React, Node.js e carreira em programação.","react node javascript carreira programacao","code","React e Node",0],
+["Python para o trabalho","Hashtag Programação (YouTube)","Tecnologia","Iniciante","PT","vídeo","não",pl("HashtagProgramacao"),"Python com foco em automação de tarefas e dados.","python automacao dados programacao","code","Python",0],
+["Programação","Khan Academy","Tecnologia","Iniciante","PT","interativo","não","https://pt.khanacademy.org/computing","Programação com desenhos e animações, ótimo para começar.","javascript programar logica programacao","code","Programação",0],
+["Treinamentos Microsoft","Microsoft Learn","Tecnologia","Intermediário","PT","texto","sim","https://learn.microsoft.com/pt-br/training/","Azure, Power BI, C#, Excel e mais, com selos de conclusão.","azure power bi c# nuvem excel dados","cloud","Microsoft",0],
+["Redes e cibersegurança","Cisco Networking Academy","Tecnologia","Iniciante","PT","interativo","sim","https://www.netacad.com/","Redes, segurança e Linux com certificado.","redes ciberseguranca seguranca linux","shield","Cibersegurança",1],
+["Nuvem AWS","AWS Skill Builder","Tecnologia","Intermediário","PT","vídeo","sim","https://skillbuilder.aws/","Centenas de cursos grátis de nuvem da Amazon.","aws nuvem cloud","cloud","Nuvem AWS",1],
+["Desenvolvimento web","MDN (Mozilla)","Tecnologia","Iniciante","PT","texto","não","https://developer.mozilla.org/pt-BR/docs/Learn_web_development","Guia de HTML, CSS e JavaScript em português.","html css javascript web","code","HTML e CSS",0],
+["CS50: Ciência da Computação","Harvard","Tecnologia","Intermediário","EN","vídeo","sim","https://cs50.harvard.edu/x/","O curso de computação mais famoso do mundo.","c python sql algoritmos computacao harvard programacao","code","CS50",0],
+["CS50 Python","Harvard","Tecnologia","Iniciante","EN","vídeo","sim","https://cs50.harvard.edu/python/","Introdução a Python de Harvard.","python harvard programacao","code","CS50 Python",0],
+["Certificações web","freeCodeCamp","Tecnologia","Iniciante","EN","interativo","sim","https://www.freecodecamp.org/learn","HTML, CSS, JavaScript e Python com projetos.","html css javascript python web projetos","code","freeCodeCamp",0],
+["Full Stack Open","Universidade de Helsinque","Tecnologia","Intermediário","EN","texto","sim","https://fullstackopen.com/","React, Node.js e TypeScript na prática.","react node javascript typescript full-stack","code","Full Stack",0],
+["The Odin Project","The Odin Project","Tecnologia","Intermediário","EN","texto","não","https://www.theodinproject.com/","Currículo completo de desenvolvedor full-stack.","javascript node ruby full-stack web","code","Full Stack",0],
+// Dados e IA
+["Excel e Power BI","Hashtag Treinamentos (YouTube)","Dados e IA","Iniciante","PT","vídeo","não",pl("HashtagTreinamentos"),"Excel do básico ao avançado, Power BI e análise de dados.","excel planilha procv tabela dinamica power bi dados","sheet","Excel e Power BI",1],
+["IA, dados e carreira","IBM SkillsBuild","Dados e IA","Iniciante","PT","vídeo","sim","https://skillsbuild.org/","IA, dados, nuvem e carreira, com selos digitais.","ia inteligencia artificial dados nuvem carreira","ai","IA e dados",1],
+["Elements of AI","Universidade de Helsinque","Dados e IA","Iniciante","PT","texto","sim","https://www.elementsofai.com/","O que é inteligência artificial, sem precisar programar.","inteligencia artificial ia conceitos","ai","O que é IA",1],
+["CS50 Inteligência Artificial","Harvard","Dados e IA","Avançado","EN","vídeo","sim","https://cs50.harvard.edu/ai/","Busca, machine learning e redes neurais em Python.","ia python machine learning harvard","ai","CS50 IA",0],
+["Dados e machine learning","Kaggle Learn","Dados e IA","Iniciante","EN","interativo","sim","https://www.kaggle.com/learn","Python, pandas, SQL e machine learning no navegador.","dados pandas sql machine learning ia","bars","Dados",0],
+["IA generativa para iniciantes","Microsoft (GitHub)","Dados e IA","Iniciante","EN","texto","não","https://github.com/microsoft/generative-ai-for-beginners","21 lições para criar apps com IA generativa.","ia generativa chatgpt prompt llm","ai","IA generativa",0],
+["Cursos curtos de IA","DeepLearning.AI","Dados e IA","Intermediário","EN","vídeo","não","https://www.deeplearning.ai/courses","Prompts, agentes e modelos de linguagem.","ia llm prompt agentes chatgpt","ai","Agentes de IA",0],
+// Negócios
+["Excel, Word e gestão","Fundação Bradesco – Escola Virtual","Negócios","Iniciante","PT","texto","sim","https://www.ev.org.br/cursos","Dezenas de cursos com certificado: Excel, Word, informática, gestão, finanças e programação.","excel word informatica office financas gestao programacao bradesco administracao","sheet","Excel, Word e gestão",1],
+["Cursos online do Sebrae","Sebrae","Negócios","Iniciante","PT","vídeo","sim","https://loja.sebrae.com.br/cursos/cursos-online","Abrir empresa, MEI, vendas, finanças e marketing para pequenos negócios.","empreender negocios mei financas vendas empresa sebrae","store","Abra seu negócio",1],
+["Programa Senac de Gratuidade","Senac","Negócios","Iniciante","PT","vídeo","sim","https://www.ead.senac.br/gratuito/","Cursos do Senac sem custo para pessoas de baixa renda: gestão, beleza, gastronomia, saúde e mais.","senac gratuito gestao beleza gastronomia saude administracao","cert","Senac grátis",1],
+["Cursos gratuitos FGV","FGV Educação Executiva","Negócios","Iniciante","PT","texto","sim","https://educacao-executiva.fgv.br/","Cursos curtos de economia, gestão, direito e finanças.","economia gestao financas direito fgv administracao","cert","Gestão e economia",0],
+["Santander Open Academy","Santander","Negócios","Iniciante","PT","vídeo","sim","https://www.santanderopenacademy.com/pt_br/courses.html","Cursos de tecnologia, idiomas e carreira com certificado.","carreira tecnologia idiomas ingles santander","brief","Carreira",0],
+["Carreira e liderança","Fundação Estudar","Negócios","Iniciante","PT","vídeo","não","https://www.estudar.org.br/","Carreira, liderança e escolhas profissionais.","carreira lideranca empreender","brief","Liderança",0],
+["Cursa","Cursa","Negócios","Iniciante","PT","vídeo","sim","https://cursa.app/","App com milhares de cursos em vídeo e certificado grátis.","app celular certificado varios","play","Vários cursos",0],
+// Finanças
+["Cursos sobre investimentos","B3 Educação","Finanças","Iniciante","PT","vídeo","sim","https://edu.b3.com.br/","Bolsa, Tesouro Direto e finanças pessoais, da própria B3.","investimentos bolsa tesouro acoes financas","coins","Investimentos",0],
+["Organizar o dinheiro","Me Poupe! (YouTube)","Finanças","Iniciante","PT","vídeo","não",pl("mepoupe"),"Sair das dívidas, poupar e começar a investir.","dividas poupar orcamento dinheiro investir financas","coins","Sair das dívidas",0],
+["Economia e finanças","Khan Academy","Finanças","Iniciante","PT","vídeo","não","https://pt.khanacademy.org/economics-finance-domain","Juros, inflação, economia e finanças pessoais.","financas economia juros dinheiro","coins","Economia",0],
+// Faculdade e educação
+["Aulas de faculdade","Univesp (YouTube)","Faculdade","Avançado","PT","vídeo","não","https://www.youtube.com/@univesptv/playlists","Disciplinas completas da universidade virtual do estado de São Paulo.","faculdade universidade matematica computacao engenharia pedagogia univesp","cap","Univesp",1],
+["Cursos da UFRGS","Lúmina – UFRGS","Faculdade","Iniciante","PT","vídeo","sim","https://lumina.ufrgs.br/","Cursos abertos da Universidade Federal do Rio Grande do Sul.","faculdade universidade ufrgs federal","cap","UFRGS",0],
+["+IFMG","Instituto Federal de Minas Gerais","Faculdade","Iniciante","PT","vídeo","sim","https://mais.ifmg.edu.br/","Cursos gratuitos do Instituto Federal com certificado, em várias áreas.","instituto federal if cursos tecnico informatica gestao","cap","Instituto Federal",0],
+["MOOCqueca","UFES","Faculdade","Iniciante","PT","vídeo","sim","https://mooc.ufes.br/","Cursos gratuitos de extensão da Universidade Federal do Espírito Santo.","faculdade universidade ufes extensao","cap","UFES",0],
+["Cursos para professores","AVAMEC – MEC","Faculdade","Iniciante","PT","vídeo","sim","https://avamec.mec.gov.br/","Cursos do Ministério da Educação para professores e educadores.","professor educacao pedagogia mec escola","book","Professores",0],
+["MIT OpenCourseWare","MIT","Faculdade","Avançado","EN","vídeo","não","https://ocw.mit.edu/","Aulas reais do MIT: física, matemática, engenharia.","fisica matematica engenharia faculdade mit","cap","MIT",0],
+["Aprendendo a aprender","Coursera","Faculdade","Iniciante","EN","vídeo","pago","https://www.coursera.org/learn/learning-how-to-learn","Técnicas para estudar melhor. Grátis no modo ouvinte.","estudar aprender memoria foco","book","Estudar melhor",0],
+["Digitação rápida","Keybr","Faculdade","Iniciante","EN","interativo","não","https://www.keybr.com/","Treine digitar sem olhar o teclado.","digitacao teclado","laptop","Digitação",0],
+// Marketing
+["Inbound marketing e vendas","HubSpot Academy","Marketing","Iniciante","PT","vídeo","sim","https://academy.hubspot.com/","Marketing digital, vendas e redes sociais com certificados.","marketing vendas redes sociais conteudo digital","mega","Marketing digital",1],
+["Google Ads e Analytics","Google Skillshop","Marketing","Intermediário","EN","vídeo","sim","https://skillshop.withgoogle.com/","Certificações oficiais gratuitas do Google.","google ads analytics anuncios marketing","mega","Google Ads",0],
+// Design
+["Design para redes sociais","Canva Design School","Design","Iniciante","PT","vídeo","não","https://www.canva.com/designschool/","Design para posts, apresentações e marca.","design canva redes sociais grafico","palette","Canva",0],
+["Blender: o tutorial do donut","Blender Guru (YouTube)","Design","Iniciante","EN","vídeo","não",pl("blenderguru"),"O curso mais famoso para começar em 3D.","blender 3d modelagem","palette","3D no Blender",0],
+["Drawabox","Drawabox","Design","Iniciante","EN","texto","não","https://drawabox.com/","Aprenda a desenhar do zero.","desenho arte ilustracao","pencil","Desenho",0],
+// Idiomas
+["Inglês explicado em português","Mairo Vergara (YouTube)","Idiomas","Iniciante","PT","vídeo","não",pl("mairovergara"),"Inglês do básico para destravar a fala.","ingles conversacao","talk","Inglês",1],
+["Espanhol","Espanhol com Você (YouTube)","Idiomas","Iniciante","PT","vídeo","não",pl("EspanholComVoce"),"Espanhol do zero com aulas em português.","espanhol idiomas","talk","Espanhol",0],
+["Idiomas","Duolingo","Idiomas","Iniciante","PT","interativo","não","https://www.duolingo.com/","Inglês, espanhol e outros em lições curtas diárias.","ingles espanhol idiomas lingua","talk","Duolingo",0],
+["BBC Learning English","BBC","Idiomas","Intermediário","EN","vídeo","não","https://www.bbc.co.uk/learningenglish/","Gramática, pronúncia e inglês do dia a dia.","ingles pronuncia gramatica listening","talk","English",0],
+// Música
+["Aulas de violão","Cifra Club (YouTube)","Música","Iniciante","PT","vídeo","não",pl("cifraclub"),"Primeiros acordes e músicas no violão e na guitarra.","violao guitarra musica acordes","note","Violão",0]
+];
+const slug=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const C=RAW.map(([t,p,cat,lvl,lang,fmt,cert,url,d,tags,ic,cv,hot])=>({id:slug(p+'-'+t),t,p,cat,lvl,lang,fmt,cert,url,d,tags,ic,cv,hot:!!hot}));
+
+// áreas: cores vivas
+const AREA={
+ 'Tecnologia':['#1739d4','#18b4f0','code','Programação, nuvem e segurança'],
+ 'ENEM':['#e0262b','#ff8a1f','pencil','Todas as matérias e redação'],
+ 'Concursos':['#0b2a6b','#2f62e0','scales','Direito, português e gestão pública'],
+ 'Indústria':['#2b3445','#f59e0b','gear','Manutenção, elétrica, petróleo e gás'],
+ 'Saúde':['#d3164e','#ff6f91','health','SUS, enfermagem e cuidados'],
+ 'Dados e IA':['#06806f','#20d3b0','ai','Inteligência artificial, Excel e dados'],
+ 'Negócios':['#e0560b','#ffb020','store','Empreender, MEI e gestão'],
+ 'Agro':['#3d6b0f','#8fd11e','leaf','Agricultura, pecuária e gestão rural'],
+ 'Faculdade':['#3b2fc9','#6f7cff','cap','Universidades e institutos federais'],
+ 'Finanças':['#0e7a3c','#2fd37a','coins','Dinheiro, dívidas e investimentos'],
+ 'Marketing':['#d0186f','#ff7a59','mega','Marketing digital e vendas'],
+ 'Idiomas':['#0468b1','#3cc8ff','talk','Inglês, espanhol e mais'],
+ 'Design':['#f0571a','#ff3d8b','palette','Canva, 3D e desenho'],
+ 'Música':['#8a1a9a','#e25cff','note','Violão e teoria']
+};
+const CATS=['Tudo',...Object.keys(AREA).filter(k=>C.some(c=>c.cat===k))];
+const esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+const hash=s=>{let h=7;for(const ch of s)h=(h*31+ch.charCodeAt(0))>>>0;return h};
+
+// ícones desenhados em volta de (0,0), cerca de 240 de largura; W = branco, a = cor da área
+const W='#fff';
+const ICON={
+ code:a=>`<rect x="-120" y="-90" width="240" height="170" rx="18" fill="${W}"/><rect x="-120" y="-90" width="240" height="34" rx="18" fill="#0002"/><circle cx="-96" cy="-73" r="7" fill="#ff5f57"/><circle cx="-74" cy="-73" r="7" fill="#febc2e"/><circle cx="-52" cy="-73" r="7" fill="#28c840"/><path d="M-50 -20 L-85 10 L-50 40 M50 -20 L85 10 L50 40 M18 -30 L-18 50" stroke="${a}" stroke-width="14" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`,
+ laptop:a=>`<rect x="-100" y="-90" width="200" height="130" rx="12" fill="${W}"/><rect x="-86" y="-76" width="172" height="102" rx="6" fill="${a}"/><path d="M-130 50 H130 L112 74 H-112Z" fill="${W}"/><path d="M-60 -40 H40 M-60 -15 H60 M-60 10 H20" stroke="${W}" stroke-width="10" stroke-linecap="round"/>`,
+ sheet:a=>`<rect x="-115" y="-95" width="230" height="180" rx="16" fill="${W}"/><rect x="-115" y="-95" width="230" height="42" rx="16" fill="#1f9d55"/><rect x="-115" y="-70" width="230" height="17" fill="#1f9d55"/>${[0,1,2].map(i=>`<path d="M-115 ${-15+i*34} H115" stroke="${a}" stroke-width="4" opacity=".5"/>`).join('')}<path d="M-40 -53 V85 M40 -53 V85" stroke="${a}" stroke-width="4" opacity=".5"/><rect x="-35" y="-12" width="70" height="28" fill="${a}" opacity=".85"/><text x="0" y="-62" text-anchor="middle" font-size="28" font-weight="800" fill="#fff" font-family="system-ui">X</text>`,
+ cert:a=>`<rect x="-120" y="-90" width="240" height="160" rx="14" fill="${W}"/><rect x="-104" y="-74" width="208" height="128" rx="8" fill="none" stroke="${a}" stroke-width="4"/><path d="M-70 -40 H70 M-70 -12 H40 M-70 14 H20" stroke="${a}" stroke-width="10" stroke-linecap="round"/><path d="M62 60 L50 112 L72 98 L90 116 L96 64Z" fill="#e0262b"/><circle cx="76" cy="44" r="32" fill="#ffc21a" stroke="${W}" stroke-width="6"/><path d="M62 44 L72 54 L92 34" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`,
+ store:a=>`<rect x="-110" y="-20" width="220" height="110" rx="8" fill="${W}"/>${[0,1,2,3,4].map(i=>`<path d="M${-120+i*48} -20 L${-110+i*48} -90 H${-62+i*48} L${-72+i*48} -20Z" fill="${i%2?W:a}" stroke="${W}" stroke-width="4"/>`).join('')}<rect x="-30" y="20" width="60" height="70" rx="6" fill="${a}"/><rect x="-95" y="12" width="50" height="40" rx="6" fill="${a}" opacity=".6"/><rect x="45" y="12" width="50" height="40" rx="6" fill="${a}" opacity=".6"/>`,
+ gov:a=>`<path d="M-130 -40 L0 -110 L130 -40Z" fill="${W}"/>${[-90,-45,0,45,90].map(x=>`<rect x="${x-13}" y="-30" width="26" height="100" rx="4" fill="${W}"/>`).join('')}<rect x="-135" y="76" width="270" height="22" rx="4" fill="${W}"/><circle cx="0" cy="-62" r="14" fill="${a}"/>`,
+ scales:a=>`<rect x="-8" y="-100" width="16" height="180" rx="6" fill="${W}"/><rect x="-70" y="78" width="140" height="22" rx="8" fill="${W}"/><rect x="-120" y="-78" width="240" height="14" rx="7" fill="${W}"/><path d="M-100 -64 L-130 20 M-100 -64 L-70 20 M100 -64 L70 20 M100 -64 L130 20" stroke="${W}" stroke-width="5"/><path d="M-140 20 H-60 A40 32 0 0 1 -140 20Z" fill="${a}" stroke="${W}" stroke-width="6"/><path d="M60 20 H140 A40 32 0 0 1 60 20Z" fill="${a}" stroke="${W}" stroke-width="6"/><circle cx="0" cy="-104" r="16" fill="#ffc21a"/>`,
+ pencil:a=>`<g transform="rotate(-38)"><rect x="-130" y="-26" width="200" height="52" rx="8" fill="#ffc21a"/><rect x="-130" y="-26" width="34" height="52" rx="8" fill="#ff8fa3"/><rect x="-102" y="-26" width="14" height="52" fill="#cfd6e4"/><path d="M70 -26 L130 0 L70 26Z" fill="#f6d7a7"/><path d="M110 -9 L130 0 L110 9Z" fill="#333"/></g><text x="70" y="96" text-anchor="middle" font-size="64" font-weight="800" fill="${W}" font-family="system-ui">A+</text>`,
+ gear:a=>`<g transform="translate(-20,0)">${[0,45,90,135,180,225,270,315].map(r=>`<rect x="-18" y="-108" width="36" height="48" rx="6" fill="${W}" transform="rotate(${r})"/>`).join('')}<circle r="76" fill="${W}"/><circle r="30" fill="${a}"/></g><g transform="translate(95,62) rotate(12)">${[0,60,120,180,240,300].map(r=>`<rect x="-10" y="-56" width="20" height="26" rx="4" fill="#ffc21a" transform="rotate(${r})"/>`).join('')}<circle r="40" fill="#ffc21a"/><circle r="15" fill="${a}"/></g>`,
+ oil:a=>`<path d="M-40 100 L0 -110 L40 100" stroke="${W}" stroke-width="12" fill="none" stroke-linejoin="round"/><path d="M-30 50 H30 M-20 0 H20 M-12 -50 H12 M-30 50 L20 0 M30 50 L-20 0 M-20 0 L12 -50 M20 0 L-12 -50" stroke="${W}" stroke-width="6"/><rect x="-80" y="96" width="160" height="14" rx="6" fill="${W}"/><path d="M90 -40 C90 -40 50 10 50 36 A40 40 0 0 0 130 36 C130 10 90 -40 90 -40Z" fill="#11131a" stroke="${W}" stroke-width="6"/><ellipse cx="76" cy="30" rx="9" ry="14" fill="#fff" opacity=".5"/><path d="M-130 -70 h50 v-24 h-50z" fill="#ffc21a"/>`,
+ bolt:a=>`<circle r="110" fill="${W}" opacity=".18"/><path d="M-10 -120 L70 -120 L20 -10 L80 -10 L-40 130 L-5 20 L-60 20Z" fill="#ffd60a" stroke="${W}" stroke-width="8" stroke-linejoin="round"/>`,
+ truck:a=>`<rect x="-130" y="-70" width="160" height="110" rx="10" fill="${W}"/><path d="M40 -40 H95 L130 0 V40 H40Z" fill="${W}"/><path d="M52 -28 H90 L112 0 H52Z" fill="${a}"/><circle cx="-80" cy="50" r="26" fill="#11131a" stroke="${W}" stroke-width="8"/><circle cx="85" cy="50" r="26" fill="#11131a" stroke="${W}" stroke-width="8"/><path d="M-110 -40 H-10 M-110 -14 H-40" stroke="${a}" stroke-width="10" stroke-linecap="round"/>`,
+ health:a=>`<path d="M0 110 C-150 20 -120 -110 0 -50 C120 -110 150 20 0 110Z" fill="${W}"/><rect x="-16" y="-50" width="32" height="100" rx="6" fill="${a}"/><rect x="-50" y="-16" width="100" height="32" rx="6" fill="${a}"/>`,
+ leaf:a=>`<path d="M0 110 V-10" stroke="${W}" stroke-width="12" stroke-linecap="round"/><path d="M0 0 C-20 -90 -110 -100 -130 -80 C-120 -10 -50 20 0 0Z" fill="${W}"/><path d="M0 -20 C20 -110 110 -120 130 -100 C120 -30 50 0 0 -20Z" fill="#c7f564"/><path d="M-80 110 H80" stroke="${W}" stroke-width="12" stroke-linecap="round"/>`,
+ cap:a=>`<path d="M-140 -30 L0 -90 L140 -30 L0 30Z" fill="${W}"/><path d="M-80 0 V60 C-80 90 80 90 80 60 V0 L0 34Z" fill="${W}" opacity=".9"/><path d="M110 -18 V60" stroke="#ffc21a" stroke-width="8"/><circle cx="110" cy="66" r="12" fill="#ffc21a"/><circle cx="0" cy="-30" r="10" fill="${a}"/>`,
+ book:a=>`<path d="M0 -70 C-40 -95 -100 -95 -130 -82 V90 C-100 78 -40 78 0 100 Z" fill="${W}"/><path d="M0 -70 C40 -95 100 -95 130 -82 V90 C100 78 40 78 0 100 Z" fill="${W}" opacity=".8"/><path d="M-100 -40 H-30 M-100 -10 H-30 M-100 20 H-50 M30 -40 H100 M30 -10 H100" stroke="${a}" stroke-width="8" stroke-linecap="round"/>`,
+ flask:a=>`<path d="M-30 -110 H30 M-20 -110 V-30 L-100 90 A14 14 0 0 0 -88 110 H88 A14 14 0 0 0 100 90 L20 -30 V-110" stroke="${W}" stroke-width="12" fill="none" stroke-linejoin="round"/><path d="M-62 30 H62 L92 86 H-92Z" fill="${W}"/><circle cx="-20" cy="60" r="10" fill="${a}"/><circle cx="25" cy="72" r="7" fill="${a}"/>`,
+ ai:a=>`<rect x="-90" y="-90" width="180" height="180" rx="26" fill="${W}"/>${[-50,0,50].map(v=>`<path d="M${v} -90 V-120 M${v} 90 V120 M-90 ${v} H-120 M90 ${v} H120" stroke="${W}" stroke-width="12" stroke-linecap="round"/>`).join('')}<text x="0" y="28" text-anchor="middle" font-size="84" font-weight="800" fill="${a}" font-family="system-ui">IA</text>`,
+ bars:a=>[0,1,2,3].map(i=>`<rect x="${-110+i*58}" y="${90-(i+1)*44}" width="44" height="${(i+1)*44}" rx="8" fill="${W}" opacity="${.6+i*.13}"/>`).join('')+`<path d="M-120 -40 L-40 -70 L20 -50 L120 -120" stroke="#ffd60a" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`,
+ cloud:a=>`<path d="M-90 70 A60 60 0 0 1 -80 -40 A80 80 0 0 1 70 -50 A62 62 0 0 1 90 70Z" fill="${W}"/><path d="M0 50 V-10 M-25 15 L0 -10 L25 15" stroke="${a}" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`,
+ shield:a=>`<path d="M0 -115 L100 -78 V0 C100 66 50 102 0 120 C-50 102 -100 66 -100 0 V-78Z" fill="${W}"/><rect x="-34" y="-8" width="68" height="56" rx="10" fill="${a}"/><path d="M-20 -8 V-30 A20 20 0 0 1 20 -30 V-8" stroke="${a}" stroke-width="10" fill="none"/>`,
+ coins:a=>[0,1,2].map(i=>`<ellipse cx="${-50+i*55}" cy="${70-i*48}" rx="72" ry="26" fill="#d9a400"/><ellipse cx="${-50+i*55}" cy="${58-i*48}" rx="72" ry="26" fill="#ffd60a" stroke="${W}" stroke-width="4"/>`).join('')+`<text x="60" y="-24" text-anchor="middle" font-size="34" font-weight="800" fill="#7a5a00" font-family="system-ui">R$</text>`,
+ brief:a=>`<rect x="-120" y="-50" width="240" height="150" rx="16" fill="${W}"/><path d="M-40 -50 V-80 H40 V-50" stroke="${W}" stroke-width="14" fill="none"/><rect x="-120" y="0" width="240" height="14" fill="${a}" opacity=".5"/><rect x="-22" y="-8" width="44" height="30" rx="6" fill="${a}"/>`,
+ talk:a=>`<rect x="-130" y="-100" width="170" height="110" rx="26" fill="${W}"/><path d="M-100 5 L-106 45 L-60 8Z" fill="${W}"/><rect x="-20" y="-20" width="160" height="100" rx="26" fill="#ffd60a"/><path d="M110 75 L118 110 L80 78Z" fill="#ffd60a"/><text x="-45" y="-30" text-anchor="middle" font-size="46" font-weight="800" fill="${a}" font-family="system-ui">Hi!</text><text x="60" y="46" text-anchor="middle" font-size="42" font-weight="800" fill="#11131a" font-family="system-ui">Olá</text>`,
+ note:a=>`<circle cx="-60" cy="70" r="40" fill="${W}"/><circle cx="90" cy="40" r="40" fill="#ffd60a"/><path d="M-22 70 V-80 L128 -110 V40" stroke="${W}" stroke-width="16" fill="none" stroke-linejoin="round"/><path d="M-22 -50 L128 -80" stroke="${W}" stroke-width="16"/>`,
+ palette:a=>`<path d="M0 -110 C80 -110 130 -50 120 10 C112 60 60 50 50 80 C40 110 20 115 0 115 C-70 115 -125 60 -125 0 C-125 -60 -70 -110 0 -110Z" fill="${W}"/><circle cx="-60" cy="-30" r="20" fill="#e0262b"/><circle cx="-10" cy="-68" r="20" fill="#ffd60a"/><circle cx="50" cy="-48" r="20" fill="#1739d4"/><circle cx="-70" cy="35" r="20" fill="#20d3b0"/>`,
+ mega:a=>`<path d="M-110 -30 L60 -110 V100 L-110 30Z" fill="${W}"/><rect x="-140" y="-36" width="44" height="72" rx="10" fill="#ffd60a"/><path d="M-80 30 L-60 100 H-30 L-46 36" fill="${W}"/><path d="M90 -40 Q120 0 90 40 M110 -70 Q160 0 110 70" stroke="#ffd60a" stroke-width="12" fill="none" stroke-linecap="round"/>`,
+ play:a=>`<rect x="-120" y="-85" width="240" height="170" rx="30" fill="${W}"/><path d="M-30 -45 L55 0 L-30 45Z" fill="${a}"/>`
+};
+
+function thumb(c,big){
+ const [d1,d2]=AREA[c.cat];const h=hash(c.id);const gid='g'+h+(big?'b':'');
+ const who=c.p.replace(/\s*\(YouTube\)/,'');const yt=c.p.includes('YouTube');
+ const cv=c.cv,fs=cv.length>16?40:cv.length>11?48:56;
+ return `<svg viewBox="0 0 600 338" role="img" aria-label="Capa: ${esc(cv)}"><defs><linearGradient id="${gid}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${d1}"/><stop offset="1" stop-color="${d2}"/></linearGradient></defs>
+ <rect width="600" height="338" fill="url(#${gid})"/>
+ <circle cx="${470+h%40}" cy="${120+(h>>6)%30}" r="150" fill="#fff" opacity=".1"/><circle cx="${40+(h>>3)%80}" cy="${-20+(h>>8)%40}" r="90" fill="#fff" opacity=".07"/>
+ <g transform="translate(455,150) scale(.78)">${ICON[c.ic](d1)}</g>
+ ${c.hot?`<g transform="translate(28,26)"><rect width="104" height="34" rx="17" fill="#ffd60a"/><text x="52" y="23" text-anchor="middle" font-size="18" font-weight="800" fill="#11131a" font-family="Plus Jakarta Sans,system-ui">Em alta</text></g>`:''}
+ <text x="32" y="${c.hot?118:96}" font-size="20" font-weight="700" fill="#fff" opacity=".9" font-family="Plus Jakarta Sans,system-ui">${esc(who.length>30?who.slice(0,28)+'…':who)}</text>
+ ${wrap(cv,fs).map((l,i,arr)=>`<text x="32" y="${300-(arr.length-1-i)*fs*1.02}" font-size="${fs}" font-weight="800" fill="#fff" letter-spacing="-1.5" font-family="Plus Jakarta Sans,system-ui" style="paint-order:stroke" stroke="#0003" stroke-width="2">${esc(l)}</text>`).join('')}
+ ${yt?`<g transform="translate(${big?520:520},${c.hot?24:24})"><rect width="52" height="36" rx="9" fill="#ff0033"/><path d="M21 10 L35 18 L21 26Z" fill="#fff"/></g>`:''}</svg>`;
+}
+function wrap(s,fs){const max=Math.floor(330/(fs*.56));const w=s.split(' ');const out=[];let cur='';for(const x of w){if((cur+' '+x).trim().length>max&&cur){out.push(cur);cur=x}else cur=(cur+' '+x).trim()}out.push(cur);return out.slice(0,2)}
+
+const $=id=>document.getElementById(id);
+const norm=s=>String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
+const hit=(c,words)=>{const h=norm([c.t,c.p,c.cat,c.d,c.tags,c.cv].join(' '));const sp=' '+h.replace(/[^a-z0-9#+]+/g,' ')+' ';return words.every(w=>w.length<3?sp.includes(' '+w+' '):h.includes(w))};
+const STAT={quero:'Quero fazer',fazendo:'Fazendo',feito:'Concluído'};
+let mine={};try{mine=JSON.parse(localStorage.getItem('aulalivre.mine3')||'{}')}catch(e){}
+const st={q:'',cat:'Tudo',view:'home',lang:'PT',lvl:'',cert:false,tab:'todos'};
+const save=()=>{try{localStorage.setItem('aulalivre.mine3',JSON.stringify(mine))}catch(e){}};
+const icon={prev:'<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg>',next:'<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg>',heart:'<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.6-7 10-7 10z" stroke="currentColor" stroke-width="2" fill="none"/></svg>'};
+const catName=k=>k==='ENEM'?'ENEM e vestibular':k==='Indústria'?'Indústria e petróleo':k==='Faculdade'?'Faculdade e educação':k==='Concursos'?'Concursos públicos':k;
+
+function card(c){
+ const s=mine[c.id];
+ return `<div class="card" role="button" tabindex="0" data-open="${c.id}" aria-label="${esc(c.t)}, ${esc(c.p)}">
+  <div class="th">${thumb(c)}${s?`<span class="st">${STAT[s]}</span>`:''}</div>
+  <button class="heart" data-save="${c.id}" aria-pressed="${!!s}" aria-label="${s?'Tirar da':'Salvar na'} minha lista">${icon.heart}</button>
+  <h3>${esc(c.t)}</h3><p class="pv">${esc(c.p)}</p>
+  <div class="chips"><span class="chip f">Grátis</span>${c.cert==='sim'?'<span class="chip c">Certificado grátis</span>':''}${c.lang==='EN'?'<span class="chip">Em inglês</span>':''}<span class="chip">${esc(c.lvl)}</span></div>
+ </div>`;
+}
+function row(title,sub,list,key,color){
+ if(!list.length)return'';
+ return `<section class="sec"><div class="sh"><div><h2>${color?`<i style="background:${color}"></i>`:''}${title}</h2>${sub?`<p>${sub}</p>`:''}</div>
+  <div class="nav"><button data-scroll="${key}" data-dir="-1" aria-label="Anteriores">${icon.prev}</button><button data-scroll="${key}" data-dir="1" aria-label="Próximos">${icon.next}</button></div></div>
+  <div class="row" id="row-${key}">${list.map(card).join('')}</div></section>`;
+}
+const fallback=q=>{
+ const e=encodeURIComponent(q||'curso gratuito');
+ return `<section class="more"><h2>${q?`Procurar “${esc(q)}” em outros sites`:'Não achou o que queria?'}</h2><p>Leve a sua busca para os maiores sites de cursos grátis.</p><div class="links">${[
+  ['YouTube','cursos completos em português',`https://www.youtube.com/results?search_query=${encodeURIComponent((q?q+' ':'')+'curso completo gratuito')}`],
+  ['Google','cursos grátis com certificado',`https://www.google.com/search?q=${encodeURIComponent((q?q+' ':'')+'curso gratuito com certificado')}`],
+  ['Escola Virtual Gov','cursos do governo com certificado','https://www.escolavirtual.gov.br/catalogo'],
+  ['Khan Academy','em português',`https://pt.khanacademy.org/search?page_search_query=${e}`],
+  ['Coursera','grátis no modo ouvinte',`https://www.coursera.org/search?query=${e}`]
+ ].map(([n,s,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener"><b>${n}</b><small>${s}</small></a>`).join('')}</div></section>`;
+};
+const toolsHtml=()=>`<div class="tools">
+ <select id="fLang" aria-label="Idioma"><option value="PT"${st.lang==='PT'?' selected':''}>Em português</option><option value=""${st.lang===''?' selected':''}>Todos os idiomas</option><option value="EN"${st.lang==='EN'?' selected':''}>Em inglês</option></select>
+ <select id="fLvl" aria-label="Nível"><option value="">Todos os níveis</option>${['Iniciante','Intermediário','Avançado'].map(l=>`<option${st.lvl===l?' selected':''}>${l}</option>`).join('')}</select>
+ <label><input type="checkbox" id="fCert"${st.cert?' checked':''}> Certificado grátis</label></div>`;
+const tile=k=>{const [a,b,ic,sub]=AREA[k];return `<button data-cat="${esc(k)}" style="background:linear-gradient(135deg,${a},${b})"><svg viewBox="-150 -150 300 300" aria-hidden="true">${ICON[ic](a)}</svg><b>${esc(catName(k))}</b><span>${esc(sub)}</span></button>`};
+
+function draw(){
+ try{const u=new URL(location.href);u.searchParams.delete('q');u.searchParams.delete('area');if(st.view!=='mine'){if(st.q)u.searchParams.set('q',st.q);if(st.cat!=='Tudo')u.searchParams.set('area',st.cat)}if(u.href!==location.href)history.replaceState(null,'',u)}catch(e){}
+ $('myCount').textContent=Object.keys(mine).length;
+ $('cats').innerHTML=CATS.map(c=>`<button data-cat="${esc(c)}" aria-pressed="${st.view!=='mine'&&st.cat===c}">${c==='Tudo'?'':`<i style="background:linear-gradient(135deg,${AREA[c][0]},${AREA[c][1]})"></i>`}${esc(c==='Tudo'?'Tudo':catName(c))}</button>`).join('');
+ $('hero').hidden=st.view!=='home';
+ const m=$('main');
+ if(st.view==='home'){
+  const pt=C.filter(c=>c.lang==='PT');
+  m.innerHTML=
+   row('Em alta no Brasil','Áreas com mais procura e vagas em 2026: tecnologia, saúde, indústria, concursos e agro.',pt.filter(c=>c.hot),'hot','#ff8a1f')+
+   `<section class="sec qzcta"><div><h2>Não sabe o que estudar?</h2><p>Responda 4 perguntas e veja carreiras que combinam com você, o que cada uma faz, como começar e quanto paga.</p></div><button class="btn y" data-quiz>Fazer o quiz</button></section>`+
+   `<section class="sec"><div class="sh"><div><h2>Escolha uma área</h2><p>Do ENEM ao petróleo e gás, tudo de graça.</p></div></div><div class="areas">${Object.keys(AREA).filter(k=>C.some(c=>c.cat===k)).map(tile).join('')}</div></section>`+
+   row('Com certificado grátis','Termine e ganhe certificado, sem pagar nada.',pt.filter(c=>c.cert==='sim'),'cert','#1739d4')+
+   Object.keys(AREA).map(k=>row(catName(k),AREA[k][3],C.filter(c=>c.cat===k).sort((a,b)=>(a.lang==='PT'?0:1)-(b.lang==='PT'?0:1)),'c'+slug(k),`linear-gradient(135deg,${AREA[k][0]},${AREA[k][1]})`)).join('')+
+   `<p class="src">“Em alta” marca cursos das áreas que guias de carreira de 2026 apontam como as de maior procura e oferta de vagas no Brasil.</p>`+
+   fallback('');
+  return;
+ }
+ if(st.view==='mine'){
+  const ids=Object.keys(mine).filter(i=>C.some(c=>c.id===i)),cnt=k=>ids.filter(i=>mine[i]===k).length;
+  const done=cnt('feito'),pct=ids.length?Math.round(done/ids.length*100):0;
+  const list=C.filter(c=>mine[c.id]&&(st.tab==='todos'||mine[c.id]===st.tab));
+  m.innerHTML=`<div class="res">Minha lista</div>
+   ${ids.length?`<div class="prog" role="img" aria-label="${pct}% concluído"><i style="width:${pct}%"></i></div><p style="margin:0;color:var(--mute)">${done} de ${ids.length} concluídos</p>`:''}
+   <div class="mytabs">${[['todos','Todos',ids.length],...Object.entries(STAT).map(([k,v])=>[k,v,cnt(k)])].map(([k,v,n])=>`<button data-tab="${k}" aria-pressed="${st.tab===k}">${v}<b>${n}</b></button>`).join('')}</div>
+   ${list.length?`<div class="grid">${list.map(card).join('')}</div>`:`<div class="empty">${ids.length?'Nenhum curso nesta situação ainda.':'Sua lista está vazia. Toque no coração de um curso para guardar aqui e acompanhar seu progresso.'}</div>`}`;
+  return;
+ }
+ const words=norm(st.q).split(/\s+/).filter(Boolean);
+ const base=C.filter(c=>(st.cat==='Tudo'||c.cat===st.cat)&&(!st.lvl||c.lvl===st.lvl)&&(!st.cert||c.cert==='sim')&&hit(c,words));
+ const list=base.filter(c=>!st.lang||c.lang===st.lang).sort((a,b)=>(b.hot-a.hot)||((a.lang==='PT'?0:1)-(b.lang==='PT'?0:1)));
+ const other=base.length-list.length;
+ const title=st.q?`${list.length} ${list.length===1?'resultado':'resultados'} para “${esc(st.q)}”`:`${st.cat==='Tudo'?'Todos os cursos':esc(catName(st.cat))} <span style="color:var(--mute);font-weight:600">· ${list.length}</span>`;
+ {const lv=document.getElementById('live');if(lv)lv.textContent=list.length+(list.length===1?' curso encontrado':' cursos encontrados');}
+ m.innerHTML=toolsHtml()+`<div class="res">${title}</div>`+
+  (list.length?`<div class="grid">${list.map(card).join('')}</div>`:`<div class="empty">${other?`Nada em português, mas há ${other} ${other===1?'curso':'cursos'} em inglês. Troque para “Todos os idiomas”.`:'Nenhum curso do catálogo bate com essa busca. Veja outros sites logo abaixo.'}</div>`)+
+  fallback(st.q.trim());
+}
+
+function openCourse(id){
+ const c=C.find(x=>x.id===id);if(!c)return;
+ const s=mine[c.id];
+ $('dBody').innerHTML=`<div class="dt">${thumb(c,true)}</div><button class="x" data-close aria-label="Fechar">×</button>
+ <div class="db"><div class="chips"><span class="chip f">Grátis</span>${c.cert==='sim'?'<span class="chip c">Certificado grátis</span>':c.cert==='pago'?'<span class="chip">Certificado pago</span>':''}${c.hot?'<span class="chip h">Em alta</span>':''}</div>
+ <h2 id="dTitle">${esc(c.t)}</h2><p class="pv">${esc(c.p)}</p><p>${esc(c.d)}</p>
+ <div class="facts"><div><span>Área</span><b>${esc(catName(c.cat))}</b></div><div><span>Nível</span><b>${esc(c.lvl)}</b></div><div><span>Idioma</span><b>${c.lang==='PT'?'Português':'Inglês'}</b></div><div><span>Formato</span><b>${esc(c.fmt[0].toUpperCase()+c.fmt.slice(1))}</b></div></div>
+ <div class="dact"><a class="btn a" href="${esc(c.url)}" target="_blank" rel="noopener">Começar curso grátis</a>
+ <select data-st="${c.id}" aria-label="Situação na minha lista"><option value="">Não está na minha lista</option>${Object.entries(STAT).map(([k,v])=>`<option value="${k}"${s===k?' selected':''}>${v}</option>`).join('')}</select></div>
+ <p class="note">O curso abre no site de ${esc(c.p)}.${c.p.includes('YouTube')?' O link leva às playlists do canal: escolha o curso lá.':''}${c.fmt==='presencial'?' As vagas abrem por edital: confira se há inscrições abertas na sua cidade.':''}</p></div>`;
+ const d=$('dlg');if(!d.open){try{d.showModal()}catch(e){d.setAttribute('open','')}}
+}
+
+const go=(view,extra)=>{Object.assign(st,{view},extra||{});draw();scrollTo({top:0})};
+const search=q=>{$('q').value=q;st.q=q;go(q?'list':'home')};
+$('f').addEventListener('submit',e=>{e.preventDefault();st.q=$('q').value.trim();go(st.q||st.cat!=='Tudo'?'list':'home')});
+$('q').addEventListener('input',()=>{st.q=$('q').value.trim();st.view=st.q?'list':(st.cat==='Tudo'?'home':'list');draw()});
+$('home').addEventListener('click',()=>{$('q').value='';go('home',{q:'',cat:'Tudo'})});
+$('tabMine').addEventListener('click',()=>go('mine'));
+$('goExplore').addEventListener('click',()=>go('list',{cat:'Tudo'}));
+$('goCert').addEventListener('click',()=>go('list',{cat:'Tudo',cert:true}));
+document.querySelectorAll('.qk button').forEach(b=>b.addEventListener('click',()=>search(b.dataset.q)));
+$('dlg').addEventListener('click',e=>{if(e.target===$('dlg')||e.target.closest('[data-close]'))$('dlg').close()});
+document.addEventListener('click',e=>{
+ const h=e.target.closest('[data-save]');
+ if(h){e.stopPropagation();const id=h.dataset.save;if(mine[id])delete mine[id];else mine[id]='quero';save();draw();return}
+ const s=e.target.closest('[data-scroll]');
+ if(s){const r=$('row-'+s.dataset.scroll);r.scrollBy({left:r.clientWidth*.9*+s.dataset.dir,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});return}
+ const c=e.target.closest('[data-cat]');
+ if(c){st.cat=c.dataset.cat;const wasHome=st.view==='home';st.view=st.cat==='Tudo'&&!st.q?'home':'list';draw();if(wasHome&&st.view==='list')scrollTo({top:0});return}
+ const t=e.target.closest('[data-tab]');
+ if(t){st.tab=t.dataset.tab;draw();return}
+ const o=e.target.closest('[data-open]');
+ if(o)openCourse(o.dataset.open);
+});
+// ===== Quiz: "Não sei o que estudar" =====
+// Salários: médias mensais aproximadas, salário-base, variam por cidade e empresa. Fontes ao lado de cada carreira.
+const CAR={
+ dev:{n:'Programador(a) júnior',a:'Tecnologia',q:'programacao',
+  faz:'Cria e conserta sites, apps e sistemas. Passa o dia escrevendo código, testando e resolvendo problemas com a equipe.',
+  como:['Aprenda lógica e uma linguagem (Python ou JavaScript) com os cursos grátis daqui.','Faça 2 ou 3 projetos pequenos e coloque no GitHub.','Procure estágio ou vaga júnior; muitas são remotas.'],
+  sal:'R$ 3.161',fonte:'média em anúncios de vaga (Indeed)',tempo:'6 a 12 meses de estudo para a primeira vaga'},
+ dados:{n:'Analista de dados júnior',a:'Dados e IA',q:'excel dados',
+  faz:'Organiza planilhas e números da empresa e transforma em gráficos e respostas que ajudam a decidir.',
+  como:['Domine Excel (PROCV, tabela dinâmica).','Aprenda Power BI e o básico de SQL.','Monte um painel com dados públicos e mostre na entrevista.'],
+  sal:'R$ 4.704',fonte:'estimativa de anúncios de vaga (Jooble)',tempo:'4 a 8 meses'},
+ eletrica:{n:'Eletricista de manutenção industrial',a:'Indústria',q:'eletrica',
+  faz:'Instala e conserta a parte elétrica de máquinas e fábricas: motores, painéis e comandos. Trabalho prático, de mão na massa.',
+  como:['Comece pelos vídeos de elétrica e pelos cursos do SENAI daqui.','Faça a NR-10 (segurança em eletricidade), exigida pelas empresas.','Um curso técnico ou de qualificação ajuda muito a ser contratado.'],
+  sal:'R$ 3.015',fonte:'média CLT do CAGED (Portal Salário); com periculosidade pode subir cerca de 30%',tempo:'3 a 12 meses'},
+ seg:{n:'Técnico(a) em segurança do trabalho',a:'Indústria',q:'seguranca do trabalho',
+  faz:'Previne acidentes: inspeciona locais, treina equipes, cuida dos EPIs e das normas (NRs) em fábricas, obras e empresas.',
+  como:['Estude as NRs com os cursos grátis do SENAI e da ENAP.','O cargo exige curso técnico em segurança do trabalho e registro.','Há cursos técnicos gratuitos em institutos federais e no Pronatec: fique de olho nos editais.'],
+  sal:'R$ 3.909',fonte:'média CLT do CAGED (Portal Salário)',tempo:'curso técnico de 1 a 2 anos'},
+ petro:{n:'Técnico(a) de operação em petróleo e gás',a:'Indústria',q:'petroleo',
+  faz:'Opera e acompanha equipamentos de refinarias e plataformas: bombas, válvulas, tanques e controles. Em plataforma, trabalha em escala (por exemplo, 14 dias embarcado e 14 de folga).',
+  como:['Conheça a área com os cursos daqui (Petrobras Autonomia e Renda, Alison).','Faça curso técnico em petróleo e gás, mecânica, química ou elétrica.','Para embarcar, são exigidos cursos obrigatórios de segurança offshore.'],
+  sal:'R$ 4.369',fonte:'média CLT do CAGED para técnico de operação em refino (Portal Salário); embarcado, com adicionais, costuma ser bem mais',tempo:'curso técnico de 1 a 2 anos'},
+ enf:{n:'Técnico(a) de enfermagem',a:'Saúde',q:'saude',
+  faz:'Cuida de pacientes em hospitais, postos e clínicas: sinais vitais, curativos, medicação e apoio ao enfermeiro.',
+  como:['Conheça a área com os cursos grátis do SUS daqui (UNA-SUS, AVASUS).','A profissão exige curso técnico presencial reconhecido e registro no COREN.','Há curso técnico gratuito em escolas técnicas estaduais e institutos federais.'],
+  sal:'R$ 2.620',fonte:'média em anúncios de vaga (Indeed)',tempo:'curso técnico de cerca de 2 anos'},
+ inss:{n:'Servidor(a) público: Técnico do Seguro Social (INSS)',a:'Concursos',q:'concurso',
+  faz:'Atende a população nas agências do INSS e analisa pedidos de aposentadoria e benefícios. Emprego estável, por concurso.',
+  como:['Exige só ensino médio completo.','Estude português, direito constitucional e administrativo com os cursos grátis daqui.','Acompanhe a abertura do edital e faça provas antigas.'],
+  sal:'R$ 6.355',fonte:'salário inicial após a Lei 15.141 (sites de concurso); o edital oficial confirma o valor',tempo:'6 a 18 meses de estudo'},
+ social:{n:'Social media',a:'Marketing',q:'marketing',
+  faz:'Cuida das redes sociais de empresas: planeja posts, cria artes e textos, responde o público e mede resultados.',
+  como:['Faça os cursos grátis de marketing digital (HubSpot) e Canva daqui.','Monte um portfólio cuidando das redes de um negócio do seu bairro.','Comece como freelancer ou assistente de marketing.'],
+  sal:'R$ 2.857',fonte:'média CLT do CAGED (Portal Salário)',tempo:'2 a 6 meses'},
+ agro:{n:'Técnico(a) agrícola',a:'Agro',q:'agro',
+  faz:'Orienta produtores no campo: plantio, solo, pragas, máquinas e criação de animais. Trabalha muito ao ar livre.',
+  como:['Conheça o setor com os cursos do Senar Play daqui.','O cargo pede curso técnico em agropecuária ou agricultura.','Institutos federais têm curso técnico gratuito, muitos com internato.'],
+  sal:'R$ 3.809',fonte:'média CLT do CAGED (Portal Salário)',tempo:'curso técnico de 1 a 3 anos'},
+ log:{n:'Auxiliar de logística',a:'Indústria',q:'logistica',
+  faz:'Recebe, confere, guarda e separa mercadorias em armazéns e centros de distribuição. Uma das portas de entrada mais rápidas no mercado.',
+  como:['Faça os cursos grátis de logística do SEST SENAT daqui.','Aprenda Excel básico: ajuda a crescer para analista.','Com experiência, dá para virar líder ou analista de logística.'],
+  sal:'R$ 1.975',fonte:'média CLT do CAGED (Portal Salário)',tempo:'1 a 3 meses'},
+ fac:{n:'Entrar na faculdade pelo ENEM',a:'ENEM',q:'enem',
+  faz:'Com a nota do ENEM você concorre a vagas em universidades públicas (Sisu) e a bolsas em faculdades particulares (Prouni) e ao Fies.',
+  como:['Estude todas as matérias com os professores do YouTube daqui.','Treine com as provas antigas oficiais do INEP.','Treine uma redação por semana.'],
+  sal:null,fonte:'',tempo:'de 6 meses a 1 ano de estudo'}
+};
+const QZ=[
+ {t:'O que você mais curte fazer?',o:[
+  ['Mexer com computador e tecnologia',{dev:3,dados:2,social:1}],
+  ['Consertar, montar ou mexer em máquinas',{eletrica:3,petro:2,seg:1}],
+  ['Cuidar e ajudar pessoas',{enf:3,inss:2,seg:1}],
+  ['Criar, postar e vender',{social:3,dados:1}],
+  ['Natureza, campo e animais',{agro:3,log:1}],
+  ['Organizar papéis, números e processos',{inss:3,dados:2,log:2}]]},
+ {t:'Qual é o seu objetivo agora?',o:[
+  ['Começar a trabalhar rápido',{log:3,social:2,eletrica:2,dev:1}],
+  ['Estabilidade e bom salário fixo',{inss:3,petro:1,seg:1}],
+  ['Entrar na faculdade',{fac:4}],
+  ['Crescer e ganhar mais',{dados:2,dev:2,petro:2,seg:2}],
+  ['Ter meu próprio negócio',{social:2,agro:1,eletrica:1}]]},
+ {t:'Até onde você estudou?',o:[
+  ['Ensino fundamental',{log:2,eletrica:1,social:1,fac:-2,inss:-4}],
+  ['Ensino médio, ainda estudando',{fac:3,dev:1,inss:-4}],
+  ['Ensino médio completo',{inss:2,seg:1,enf:1,petro:1,agro:1}],
+  ['Faculdade ou curso técnico',{dados:2,dev:1,inss:1,fac:-3}]]},
+ {t:'Onde você se imagina trabalhando?',o:[
+  ['Em escritório ou de casa',{dev:2,dados:2,social:2,inss:1}],
+  ['Em fábrica, obra ou plataforma',{eletrica:2,seg:2,petro:3,log:1}],
+  ['Em hospital ou posto de saúde',{enf:3}],
+  ['Ao ar livre, no campo',{agro:3}],
+  ['Tanto faz',{}]]}
+];
+const qz={i:0,pts:{},hist:[]};
+function quizStep(){
+ const q=QZ[qz.i];
+ $('dBody').innerHTML=`<button class="x" data-close aria-label="Fechar">×</button><div class="db qz">
+  <p class="qzp">Pergunta ${qz.i+1} de ${QZ.length}</p><div class="qzbar" aria-hidden="true"><i style="width:${(qz.i/QZ.length)*100}%"></i></div>
+  <h2 id="dTitle">${esc(q.t)}</h2>
+  <div class="qzo">${q.o.map(([l],k)=>`<button data-qz="${k}">${esc(l)}</button>`).join('')}</div>
+  ${qz.i?'<button class="qzback" data-qzback>Voltar</button>':''}</div>`;
+ const b=$('dBody').querySelector('[data-qz]');if(b)b.focus();
+}
+function quizResult(){
+ const top=Object.entries(qz.pts).filter(([,v])=>v>0).sort((a,b)=>b[1]-a[1]).slice(0,3).map(([k])=>k);
+ if(!top.length)top.push('log','dev','inss');
+ $('dBody').innerHTML=`<button class="x" data-close aria-label="Fechar">×</button><div class="db qz">
+  <p class="qzp">Seu resultado</p>
+  <h2 id="dTitle">Caminhos que combinam com você</h2>
+  <p class="pv">Ideias para começar, a partir das suas respostas. Você pode explorar todas.</p>
+  ${top.map((k,i)=>{const c=CAR[k],[a1,a2]=AREA[c.a];return `<article class="car">
+   <div class="carh" style="background:linear-gradient(135deg,${a1},${a2})"><span>${i===0?'Mais indicado':'Também combina'}</span><h3>${esc(c.n)}</h3></div>
+   <div class="carb"><p>${esc(c.faz)}</p>
+   <div class="carf">${c.sal?`<div><span>Salário médio</span><b>${c.sal}<small> /mês</small></b></div>`:''}<div><span>Tempo para começar</span><b>${esc(c.tempo)}</b></div></div>
+   <h4>Como começar</h4><ol>${c.como.map(x=>`<li>${esc(x)}</li>`).join('')}</ol>
+   ${c.sal?`<p class="note">Fonte: ${esc(c.fonte)}. Valor aproximado de salário-base, que muda com a cidade, a empresa e a experiência.</p>`:''}
+   <button class="btn a" data-qzgo="${esc(c.q)}">Ver cursos grátis para começar</button></div></article>`}).join('')}
+  <button class="qzback" data-qzagain>Refazer o quiz</button></div>`;
+ $('dTitle').focus?.();
+}
+function openQuiz(){qz.i=0;qz.pts={};qz.hist=[];quizStep();const d=$('dlg');if(!d.open){try{d.showModal()}catch(e){d.setAttribute('open','')}}}
+$('dlg').addEventListener('click',e=>{
+ const o=e.target.closest('[data-qz]');
+ if(o){const add=QZ[qz.i].o[+o.dataset.qz][1];qz.hist.push(add);for(const[k,v]of Object.entries(add))qz.pts[k]=(qz.pts[k]||0)+v;qz.i++;qz.i<QZ.length?quizStep():quizResult();return}
+ if(e.target.closest('[data-qzback]')){const add=qz.hist.pop();if(add)for(const[k,v]of Object.entries(add))qz.pts[k]-=v;qz.i=Math.max(0,qz.i-1);quizStep();return}
+ if(e.target.closest('[data-qzagain]')){openQuiz();return}
+ const g=e.target.closest('[data-qzgo]');
+ if(g){$('dlg').close();search(g.dataset.qzgo)}
+});
+document.addEventListener('click',e=>{if(e.target.closest('[data-quiz]'))openQuiz()});
+document.addEventListener('keydown',e=>{
+ const o=e.target.closest&&e.target.closest('[data-open]');
+ if(o&&e.target===o&&(e.key==='Enter'||e.key===' ')){e.preventDefault();openCourse(o.dataset.open)}
+ const r=e.target.closest&&e.target.closest('.row');
+ if(r&&(e.key==='ArrowRight'||e.key==='ArrowLeft')){r.scrollBy({left:(e.key==='ArrowRight'?1:-1)*r.clientWidth*.9,behavior:'smooth'})}
+});
+document.addEventListener('change',e=>{
+ const s=e.target.closest('[data-st]');
+ if(s){if(s.value)mine[s.dataset.st]=s.value;else delete mine[s.dataset.st];save();draw();return}
+ if(e.target.id==='fLang'){st.lang=e.target.value;draw()}
+ if(e.target.id==='fLvl'){st.lvl=e.target.value;draw()}
+ if(e.target.id==='fCert'){st.cert=e.target.checked;draw()}
+});
+
+const pt=C.filter(c=>c.lang==='PT').length,cert=C.filter(c=>c.cert==='sim').length,areas=CATS.length-1;
+$('nums').innerHTML=[[C.length,'cursos grátis'],[pt,'em português'],[cert,'com certificado grátis'],[areas,'áreas']].map(([n,l])=>`<div><b>${n}</b><span>${l}</span></div>`).join('');
+const pick=t=>C.find(c=>c.t===t);
+window.AL={thumb,C};
+try{const P=new URLSearchParams(location.search),q=(P.get('q')||'').trim().slice(0,80),a=P.get('area');if(a&&CATS.includes(a))st.cat=a;if(q){st.q=q;$('q').value=q}if(st.q||st.cat!=='Tudo')st.view='list'}catch(e){}
+$('stack').innerHTML=[pick('Autonomia e Renda Petrobras'),pick('Matemática para o ENEM'),pick('Cursos do Senado (ILB Saberes)')].map(c=>`<div class="k">${thumb(c,true)}<div>${esc(c.t)}<small>${esc(c.p)}</small></div></div>`).join('');
+draw();
+}
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"></script>
+<script>
+// Animações com GSAP (skills gsap-core, gsap-timeline e gsap-scrolltrigger): uma entrada do banner e as áreas surgindo ao rolar.
+// Se o GSAP não carregar, nada some: a página fica como está. Com "reduzir movimento", não anima.
+{
+ if(window.gsap&&window.ScrollTrigger){
+  gsap.registerPlugin(ScrollTrigger);
+  const mm=gsap.matchMedia();
+  mm.add('(prefers-reduced-motion: no-preference)',()=>{
+   if(!document.getElementById('hero').hidden){
+    const tl=gsap.timeline({defaults:{ease:'power3.out',duration:.7}});
+    tl.from('.hero h1',{y:40,autoAlpha:0})
+      .from('.hero .in > div:first-child > p',{y:24,autoAlpha:0},'-=.45')
+      .from('.cta .btn, .qzlink',{y:20,autoAlpha:0,stagger:.08},'-=.4')
+      .from('.qk button',{y:14,autoAlpha:0,stagger:.04,duration:.45},'-=.35')
+      .addLabel('nums','-=.2');
+    document.querySelectorAll('#nums b').forEach(b=>{
+     const n=+b.textContent,o={v:0};b.textContent='0';
+     tl.to(o,{v:n,duration:1.2,ease:'power2.out',onUpdate:()=>{b.textContent=Math.round(o.v)}},'nums');
+    });
+   }
+   const tiles=gsap.utils.toArray('.areas button, .qzcta');
+   if(tiles.length){
+    gsap.set(tiles,{autoAlpha:0,y:30});
+    ScrollTrigger.batch(tiles,{start:'top 92%',once:true,onEnter:b=>gsap.to(b,{autoAlpha:1,y:0,stagger:.06,duration:.55,ease:'power2.out',overwrite:true})});
+   }
+  });
+ }
+}
+</script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.186.0/build/three.module.js"}}</script>
+<script type="module">
+// Cena 3D do banner: capas de cursos, livros e capelo flutuando, em qualquer tela. Com "reduzir movimento" fica parada.
+const box=document.getElementById('stack');
+const wide=true, calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(box&&wide&&window.AL){
+ try{
+  const THREE=await import('three');
+  const cv=document.createElement('canvas');
+  const r=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true});
+  r.setPixelRatio(Math.min(devicePixelRatio,innerWidth<641?1.5:2));
+    const scene=new THREE.Scene();
+  const cam=new THREE.PerspectiveCamera(36,1,.1,100);cam.position.set(0,0,7.6);
+  scene.add(new THREE.HemisphereLight(0xdfe7ff,0x1b2a80,1.6));
+  const sun=new THREE.DirectionalLight(0xffffff,2.4);sun.position.set(4,6,6);scene.add(sun);
+  const rim=new THREE.DirectionalLight(0xffd60a,1.2);rim.position.set(-5,-2,3);scene.add(rim);
+  const root=new THREE.Group();scene.add(root);
+  // textura de uma capa: SVG da capa -> imagem -> canvas
+  const tex=svg=>new Promise(ok=>{const img=new Image();const u=URL.createObjectURL(new Blob([svg.replace('<svg ','<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="676" ')],{type:'image/svg+xml'}));img.onload=()=>{const c=document.createElement('canvas');c.width=1200;c.height=676;c.getContext('2d').drawImage(img,0,0,1200,676);URL.revokeObjectURL(u);const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=r.capabilities.getMaxAnisotropy();ok(t)};img.onerror=()=>ok(null);img.src=u});
+  const pick=t=>AL.C.find(c=>c.t===t);
+  const picks=['Autonomia e Renda Petrobras','Matemática para o ENEM','Cursos do Senado (ILB Saberes)','Excel e Power BI','Cursos do SUS'].map(pick).filter(Boolean);
+  const pos=[[-1.55,.95,.2,-.18],[1.45,1.15,-.6,.2],[.15,-.55,.9,-.05],[-1.9,-1.35,-.9,.15],[2.05,-1.05,-.3,-.2]];
+  const cards=[];
+  const textures=await Promise.all(picks.map(c=>tex(AL.thumb(c,true))));
+  const edge=new THREE.MeshStandardMaterial({color:0xffffff,roughness:.5});
+  textures.forEach((t,i)=>{
+   const w=2.5,h=w*338/600;
+   const g=new THREE.BoxGeometry(w,h,.06);
+   const face=t?new THREE.MeshBasicMaterial({map:t}):edge;
+   const m=new THREE.Mesh(g,[edge,edge,edge,edge,face,edge]);
+   const [x,y,z,rz]=pos[i];m.position.set(x,y,z);m.rotation.set(-.08,(x>0?-.28:.28),rz);
+   m.userData={x,y,z,ph:i*1.3};root.add(m);cards.push(m);
+  });
+  // livros empilhados
+  const books=new THREE.Group();
+  [[0xffd60a,0],[0xff6f91,.32],[0x20d3b0,.64]].forEach(([c,y],i)=>{const b=new THREE.Mesh(new THREE.BoxGeometry(1.25,.28,.9),[new THREE.MeshStandardMaterial({color:0xf4f1e8}),new THREE.MeshStandardMaterial({color:c,roughness:.6}),new THREE.MeshStandardMaterial({color:c,roughness:.6}),new THREE.MeshStandardMaterial({color:c,roughness:.6}),new THREE.MeshStandardMaterial({color:0xf4f1e8}),new THREE.MeshStandardMaterial({color:c,roughness:.6})]);b.position.y=y;b.rotation.y=i*.35-.3;books.add(b)});
+  books.position.set(2.35,.05,.6);books.scale.setScalar(.8);root.add(books);
+  // capelo de formatura
+  const cap=new THREE.Group();const dark=new THREE.MeshStandardMaterial({color:0x11131a,roughness:.4});
+  const top=new THREE.Mesh(new THREE.BoxGeometry(1.3,.06,1.3),dark);top.rotation.y=Math.PI/4;cap.add(top);
+  const base=new THREE.Mesh(new THREE.CylinderGeometry(.42,.48,.36,32),dark);base.position.y=-.2;cap.add(base);
+  const tas=new THREE.Mesh(new THREE.CylinderGeometry(.02,.02,.5,8),new THREE.MeshStandardMaterial({color:0xffd60a}));tas.position.set(.55,-.2,0);cap.add(tas);
+  const knot=new THREE.Mesh(new THREE.SphereGeometry(.07,16,16),new THREE.MeshStandardMaterial({color:0xffd60a}));knot.position.y=.06;cap.add(knot);
+  cap.position.set(-2.4,1.95,-.4);cap.rotation.set(.35,0,-.2);root.add(cap);
+  // pontos de luz ao fundo
+  const pts=new THREE.BufferGeometry();const N=140,arr=new Float32Array(N*3);for(let i=0;i<N;i++){arr[i*3]=(Math.random()-.5)*12;arr[i*3+1]=(Math.random()-.5)*7;arr[i*3+2]=-2-Math.random()*4}pts.setAttribute('position',new THREE.BufferAttribute(arr,3));
+  const dots=new THREE.Points(pts,new THREE.PointsMaterial({color:0xffffff,size:.045,transparent:true,opacity:.7}));root.add(dots);
+  box.prepend(cv);box.classList.add('d3');
+  // tamanho
+  const fit=()=>{const w=cv.clientWidth,h=cv.clientHeight;if(!w||!h)return;r.setSize(w,h,false);cam.aspect=w/h;cam.position.z=w<500?9.6:7.6;cam.updateProjectionMatrix();if(calm)draw(0)};
+  const ro=new ResizeObserver(fit);ro.observe(cv);
+  // mouse / toque: a cena inclina na direção do ponteiro
+  let tx=0,ty=0,cx=0,cy=0;
+  const hero=document.getElementById('hero');
+  hero.addEventListener('pointermove',e=>{const b=hero.getBoundingClientRect();tx=((e.clientX-b.left)/b.width-.5)*2;ty=((e.clientY-b.top)/b.height-.5)*2});
+  hero.addEventListener('pointerleave',()=>{tx=ty=0});
+  const clock=new THREE.Timer();clock.connect(document);
+  function draw(t){
+   cx+=(tx-cx)*.06;cy+=(ty-cy)*.06;
+   // balanço próprio da cena, mais a inclinação do ponteiro
+   root.rotation.y=cx*.35+Math.sin(t*.35)*.24;root.rotation.x=cy*.2+Math.sin(t*.27)*.07;
+   cards.forEach((m,i)=>{const u=m.userData,b=pos[i];
+    m.position.y=u.y+Math.sin(t*.9+u.ph)*.22;m.position.x=u.x+Math.cos(t*.5+u.ph)*.08;m.position.z=u.z+Math.sin(t*.7+u.ph)*.18;
+    m.rotation.z=b[3]+Math.sin(t*.6+u.ph)*.07;m.rotation.y=(u.x>0?-.28:.28)+Math.sin(t*.45+u.ph)*.16;m.rotation.x=-.08+Math.cos(t*.55+u.ph)*.06});
+   books.rotation.y=t*.45;books.position.y=.05+Math.sin(t*1.1)*.16;
+   cap.rotation.y=t*.7;cap.position.y=1.95+Math.sin(t*.8+1)*.2;cap.rotation.z=-.2+Math.sin(t*.9)*.12;
+   dots.rotation.y=t*.03;
+   r.render(scene,cam);
+  }
+  // só anima quando o banner está na tela
+  let on=true;new IntersectionObserver(es=>{on=es[0].isIntersecting}).observe(hero);
+  if(calm){fit();draw(0)}else r.setAnimationLoop(()=>{clock.update();if(on&&!hero.hidden&&!document.hidden)draw(clock.getElapsed())});
+ }catch(e){box.classList.remove('d3')}
+}
+</script>
+<script>if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))</script></body>
+</html>
