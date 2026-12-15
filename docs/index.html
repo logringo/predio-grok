@@ -6,7 +6,7 @@
 <title>Cursolândia: cursos grátis para ENEM, concursos, indústria e mais</title>
 <meta name="description" content="Ache cursos 100% gratuitos e reais em português: ENEM, concursos públicos, petróleo e gás, manutenção, saúde, Excel, tecnologia e mais. Muitos com certificado grátis.">
 <meta name="theme-color" content="#1739d4">
-<meta name="claude:search" content="Cursolândia é um app brasileiro de cursos gratuitos, com visual de plataforma de cursos online parecido com a Udemy, mas sem pagar nada. O banner tem uma cena 3D com capas de cursos, livros e um capelo flutuando. Tem busca no topo, fileiras coloridas de cursos em alta e por área (tecnologia, ENEM, concursos públicos, indústria e petróleo e gás, saúde, agro e outras), filtros de idioma, nível e certificado grátis, e uma página de detalhes para cada curso. Tem um quiz de 4 perguntas para quem não sabe o que estudar, que sugere carreiras e mostra o que fazem, como começar e o salário médio, com fonte. A pessoa abre o curso no site de quem oferece, como SENAI, Sebrae, Senado, UNA-SUS e canais do YouTube, e pode salvar cursos na sua lista e marcar o progresso.">
+<meta name="claude:search" content="Cursolândia é um app brasileiro de cursos gratuitos, com visual de plataforma de cursos online parecido com a Udemy, mas sem pagar nada. O banner tem uma cena 3D com capas de cursos, livros e um capelo flutuando. Tem busca no topo, fileiras coloridas de cursos em alta e por área (tecnologia, ENEM, concursos públicos, indústria e petróleo e gás, saúde, agro e outras), filtros de idioma, nível e certificado grátis, e uma página de detalhes para cada curso. Tem uma área de fé católica com Bíblia, catecismo, teologia, pregação e intercessão, incluindo a Renovação Carismática Católica, canto gregoriano, doutrina social, liturgia e Nossa Senhora. Tem um quiz de 4 perguntas para quem não sabe o que estudar, que sugere carreiras e mostra o que fazem, como começar e o salário médio, com fonte. A pessoa abre o curso no site de quem oferece, como SENAI, Sebrae, Senado, UNA-SUS e canais do YouTube, e pode salvar cursos na sua lista e marcar o progresso.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
@@ -146,6 +146,30 @@ dialog::backdrop{background:rgba(8,10,20,.65)}
 .dact select{border:1px solid var(--line);background:var(--bg);border-radius:12px;padding:0 12px;min-height:50px;font-size:16px;flex:1 1 160px}
 .x{position:absolute;top:12px;right:12px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.95);color:#11131a;cursor:pointer;font-size:22px;line-height:1}
 .note{font-size:13px;color:var(--mute);margin:14px 0 0}
+.acct{padding:0 14px}
+.acct .av{width:26px;height:26px;border-radius:50%;background:var(--acc);color:var(--onacc);display:grid;place-items:center;font-size:13px;font-weight:800}
+@media(max-width:640px){.acct span{display:none}}
+.dbx{padding-top:30px}.dbx h2{padding-right:44px}
+.fm{display:grid;gap:14px;margin:8px 0 6px}
+.fm label{display:grid;gap:6px;font-weight:700;font-size:15px}
+.fm input:not([type=checkbox]){border:1px solid var(--line);background:var(--bg);border-radius:12px;padding:0 14px;min-height:50px;font-size:16px}
+.fm .ck{display:flex;gap:10px;align-items:flex-start;font-weight:500;cursor:pointer}
+.fm .ck input,.ck2 input{width:22px;height:22px;margin:2px 0 0;accent-color:var(--acc);flex:none}
+.fm .note{margin:0}.fm .btn{width:100%}
+.msg{margin:0;font-weight:700;color:var(--hot)}.msg.ok{color:var(--ok)}.msg:empty{display:none}
+.lk{background:none;border:0;color:var(--acc);font-weight:700;cursor:pointer;padding:0;min-height:44px;text-decoration:underline;text-underline-offset:3px}
+.alt{margin:10px 0 0;color:var(--mute)}
+.ck2{display:flex;gap:10px;align-items:flex-start;background:var(--soft);border-radius:12px;padding:14px;margin:0 0 16px;cursor:pointer}
+.nota{display:grid;gap:6px;margin:18px 0 0;font-weight:700;font-size:15px}
+.nota textarea{border:1px solid var(--line);background:var(--bg);color:inherit;border-radius:12px;padding:12px 14px;min-height:84px;resize:vertical;font:inherit;font-weight:400}
+.nota small{font-weight:500;color:var(--mute)}
+.cont{display:grid;gap:10px;margin:6px 0 8px}
+.cont article{display:flex;gap:10px 18px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:var(--soft);border-radius:16px;padding:16px 18px;border-left:6px solid var(--ok)}
+.cont h3{margin:0;font-size:17px;line-height:1.3}.cont p{margin:4px 0 0;color:var(--mute);font-size:14px}
+.cont .q{color:var(--ink);font-style:italic}
+.cont .btn{min-height:46px;flex:0 0 auto}
+.sync{display:flex;gap:12px 18px;align-items:center;justify-content:space-between;flex-wrap:wrap;border:1px dashed var(--line);border-radius:16px;padding:14px 18px;margin:18px 0 0;color:var(--mute)}
+.sync b{color:var(--ink)}
 
 footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px;padding-block:28px}
 button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible,.card:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
@@ -200,6 +224,7 @@ button:active,.btn:active,.links a:active{transform:scale(.97)}
    <input id="q" type="search" placeholder="O que você quer aprender? ENEM, concurso, Excel, petróleo..." aria-label="Procurar curso" autocomplete="off">
   </form>
   <button class="mylist" id="tabMine"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.6-7 10-7 10z" stroke="currentColor" stroke-width="2" fill="none"/></svg><span>Minha lista</span><b id="myCount">0</b></button>
+  <button class="mylist acct" id="acct" aria-label="Entrar ou criar conta"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4" stroke="currentColor" stroke-width="2" fill="none"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg><span>Entrar</span></button>
  </div>
 </header>
 
@@ -214,7 +239,7 @@ button:active,.btn:active,.links a:active{transform:scale(.97)}
    </div>
    <button class="qzlink" data-quiz>Não sabe o que estudar? Faça o quiz de 1 minuto</button>
    <div class="qk" aria-label="Atalhos">
-    <button data-q="enem">ENEM</button><button data-q="concurso">Concursos</button><button data-q="petroleo">Petróleo e gás</button><button data-q="manutencao">Manutenção</button><button data-q="excel">Excel</button><button data-q="saude">Saúde</button>
+    <button data-q="enem">ENEM</button><button data-q="concurso">Concursos</button><button data-q="petroleo">Petróleo e gás</button><button data-q="manutencao">Manutenção</button><button data-q="excel">Excel</button><button data-q="saude">Saúde</button><button data-q="catolica">Fé católica</button>
    </div>
    <div class="nums" id="nums"></div>
   </div>
@@ -323,6 +348,25 @@ const RAW=[
 ["Espanhol","Espanhol com Você (YouTube)","Idiomas","Iniciante","PT","vídeo","não",pl("EspanholComVoce"),"Espanhol do zero com aulas em português.","espanhol idiomas","talk","Espanhol",0],
 ["Idiomas","Duolingo","Idiomas","Iniciante","PT","interativo","não","https://www.duolingo.com/","Inglês, espanhol e outros em lições curtas diárias.","ingles espanhol idiomas lingua","talk","Duolingo",0],
 ["BBC Learning English","BBC","Idiomas","Intermediário","EN","vídeo","não","https://www.bbc.co.uk/learningenglish/","Gramática, pronúncia e inglês do dia a dia.","ingles pronuncia gramatica listening","talk","English",0],
+// Fé católica (Igreja Católica Apostólica Romana)
+["Catecismo da Igreja Católica","Santa Sé (Vaticano)","Fé católica","Iniciante","PT","texto","não","https://www.vatican.va/archive/cathechism_po/index_new/prima-pagina-cic_po.html","O texto oficial do Catecismo, no site do Vaticano: o que a Igreja crê, os sacramentos, os mandamentos e a oração.","catolica catolico catecismo doutrina sacramentos igreja vaticano","cross","Catecismo",0],
+["Bíblia Sagrada","Santa Sé (Vaticano)","Fé católica","Iniciante","PT","texto","não","https://www.vatican.va/archive/bible/index_po.htm","A Bíblia completa, com os 73 livros da Bíblia católica, para ler e estudar no site do Vaticano.","catolica catolico biblia estudo biblico escritura evangelho vaticano","book","Bíblia Sagrada",0],
+["Iniciação à Teologia Católica","Cursa","Fé católica","Iniciante","PT","vídeo","sim","https://cursa.app/pt/curso-gratuito/iniciacao-a-teologia-catolica-ehie","Curso em vídeo sobre Bíblia, Tradição e Magistério da Igreja, com exercícios e certificado grátis no app Cursa.","catolica catolico teologia biblia tradicao magisterio estudo biblico","cross","Teologia católica",0],
+["Teologia Católica para Leigos","Cursa","Fé católica","Iniciante","PT","vídeo","sim","https://cursa.app/pt/curso-gratuito/teologia-catolica-para-leigos-trindade-igreja-biblia-e-moral-fbih","Trindade, Igreja, Bíblia e moral explicadas para quem não é padre nem estudou teologia.","catolica catolico teologia leigos trindade igreja biblia moral","cap","Teologia para leigos",0],
+["Formação e catequese","Padre Paulo Ricardo (YouTube)","Fé católica","Iniciante","PT","vídeo","não",pl("padrepauloricardo"),"Aulas sobre doutrina, Bíblia, sacramentos, vida dos santos e história da Igreja.","catolica catolico catequese doutrina biblia sacramentos santos","cross","Catequese",0],
+["Formação católica","Canção Nova","Fé católica","Iniciante","PT","texto","não","https://formacao.cancaonova.com/","Textos de formação da Comunidade Canção Nova sobre Bíblia, oração, sacramentos, família e vida espiritual.","catolica catolico formacao oracao biblia cancao nova","book","Canção Nova",0],
+["Pregações e formação","Canção Nova (YouTube)","Fé católica","Iniciante","PT","vídeo","não",pl("cancaonova"),"Pregações, formações e retiros da Canção Nova.","catolica catolico pregacao formacao retiro rcc carismatica","talk","Pregações",0],
+["Renovação Carismática (RCC)","RCCBRASIL (YouTube)","Fé católica","Iniciante","PT","vídeo","não",pl("RCCBRASIL"),"Canal oficial da RCC Brasil: pregações, formação carismática, intercessão, louvor e eventos como o ENF.","catolica catolico rcc renovacao carismatica pregacao intercessao grupo de oracao carismas","dove","RCC Brasil",0],
+["Pregação e intercessão","Comunidade Shalom (YouTube)","Fé católica","Iniciante","PT","vídeo","não",pl("comshalom"),"Pregações, formações e momentos de oração e intercessão da Comunidade Católica Shalom.","catolica catolico pregacao intercessao oracao shalom carismatica","dove","Shalom",0],
+["Compêndio do Catecismo","Santa Sé (Vaticano)","Fé católica","Iniciante","PT","texto","não","https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_po.html","O Catecismo resumido em perguntas e respostas curtas: bom para começar ou para revisar a fé.","catolica catolico catecismo compendio perguntas respostas doutrina vaticano","cross","Compêndio",0],
+["Doutrina Social da Igreja","Santa Sé (Vaticano)","Fé católica","Intermediário","PT","texto","não","https://www.vatican.va/roman_curia/pontifical_councils/justpeace/documents/rc_pc_justpeace_doc_20060526_compendio-dott-soc_po.html","O Compêndio oficial: o que a Igreja ensina sobre trabalho, família, política, economia, justiça e bem comum.","catolica catolico doutrina social igreja trabalho justica politica bem comum vaticano","scales","Doutrina social",0],
+["Liturgia: Sacrosanctum Concilium","Santa Sé (Vaticano)","Fé católica","Intermediário","PT","texto","não","https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19631204_sacrosanctum-concilium_po.html","O documento do Concílio Vaticano II sobre a liturgia: a Missa, os sacramentos, o ano litúrgico e a música sacra.","catolica catolico liturgia missa sacramentos ano liturgico concilio vaticano ii","book","Liturgia",0],
+["Introdução ao Canto Gregoriano","Clayton Dias (Coro da Arquidiocese de Campinas)","Fé católica","Iniciante","PT","vídeo","sim","https://claytondias.com/curso/introducao-ao-canto-gregoriano/","18 aulas sobre o canto da Igreja na Missa e no Ofício Divino, com certificado ao final do curso.","catolica catolico canto gregoriano musica liturgica coral ministerio de musica missa","note","Canto gregoriano",0],
+["Canto Gregoriano: Interpretação e Semiologia","Clayton Dias (Coro da Arquidiocese de Campinas)","Fé católica","Intermediário","PT","vídeo","sim","https://claytondias.com/curso/canto-gregoriano-interpretacao-semiologia-e-modalidade/","130 aulas gravadas para ler a notação gregoriana (neumas) e cantar com interpretação, com certificado.","catolica catolico canto gregoriano neumas partitura musica liturgica coral","note","Gregoriano avançado",0],
+["Consagração a Nossa Senhora e São José","Arautos do Evangelho","Fé católica","Iniciante","PT","vídeo","não","https://www.arautos.org/cursos/tag/formacoes-gratuitas","Cursos gratuitos de consagração total a Nossa Senhora e a São José, e sobre a vida de São José (cadastro grátis).","catolica catolico maria nossa senhora consagracao sao jose mariologia santos devocao","dove","Nossa Senhora",0],
+["Formação e espiritualidade","Padre Duarte Lara (YouTube)","Fé católica","Iniciante","PT","vídeo","não",pl("PadreDuarteLara"),"Padre português com aulas sobre Bíblia, oração, vida espiritual e temas atuais da fé.","catolica catolico espiritualidade oracao biblia formacao portugal","cross","Espiritualidade",0],
+["História da Igreja: perguntas difíceis","Christendom College","Fé católica","Intermediário","EN","vídeo","não","https://online.christendom.edu/courses/approaching-difficult-questions-in-church-history","Em inglês: Cruzadas, Inquisição, Galileu e outros temas difíceis da história da Igreja, explicados por professores.","catolica catolico historia da igreja cruzadas inquisicao galileu church history","book","História da Igreja",0],
+["Oração e santidade","Christendom College","Fé católica","Iniciante","EN","vídeo","não","https://online.christendom.edu/courses/prayer-and-the-quest-for-holiness","Em inglês: como crescer na vida de oração, a partir dos santos e da tradição da Igreja.","catolica catolico oracao santidade santos vida espiritual prayer holiness","dove","Oração",0],
 // Música
 ["Aulas de violão","Cifra Club (YouTube)","Música","Iniciante","PT","vídeo","não",pl("cifraclub"),"Primeiros acordes e músicas no violão e na guitarra.","violao guitarra musica acordes","note","Violão",0]
 ];
@@ -344,7 +388,8 @@ const AREA={
  'Marketing':['#d0186f','#ff7a59','mega','Marketing digital e vendas'],
  'Idiomas':['#0468b1','#3cc8ff','talk','Inglês, espanhol e mais'],
  'Design':['#f0571a','#ff3d8b','palette','Canva, 3D e desenho'],
- 'Música':['#8a1a9a','#e25cff','note','Violão e teoria']
+ 'Música':['#8a1a9a','#e25cff','note','Violão e teoria'],
+ 'Fé católica':['#6e1423','#d4a017','cross','Bíblia, catecismo, pregação e intercessão']
 };
 const CATS=['Tudo',...Object.keys(AREA).filter(k=>C.some(c=>c.cat===k))];
 const esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
@@ -380,6 +425,8 @@ const ICON={
  note:a=>`<circle cx="-60" cy="70" r="40" fill="${W}"/><circle cx="90" cy="40" r="40" fill="#ffd60a"/><path d="M-22 70 V-80 L128 -110 V40" stroke="${W}" stroke-width="16" fill="none" stroke-linejoin="round"/><path d="M-22 -50 L128 -80" stroke="${W}" stroke-width="16"/>`,
  palette:a=>`<path d="M0 -110 C80 -110 130 -50 120 10 C112 60 60 50 50 80 C40 110 20 115 0 115 C-70 115 -125 60 -125 0 C-125 -60 -70 -110 0 -110Z" fill="${W}"/><circle cx="-60" cy="-30" r="20" fill="#e0262b"/><circle cx="-10" cy="-68" r="20" fill="#ffd60a"/><circle cx="50" cy="-48" r="20" fill="#1739d4"/><circle cx="-70" cy="35" r="20" fill="#20d3b0"/>`,
  mega:a=>`<path d="M-110 -30 L60 -110 V100 L-110 30Z" fill="${W}"/><rect x="-140" y="-36" width="44" height="72" rx="10" fill="#ffd60a"/><path d="M-80 30 L-60 100 H-30 L-46 36" fill="${W}"/><path d="M90 -40 Q120 0 90 40 M110 -70 Q160 0 110 70" stroke="#ffd60a" stroke-width="12" fill="none" stroke-linecap="round"/>`,
+ cross:a=>`<circle r="118" fill="#ffd60a" opacity=".22"/>${[0,30,60,90,120,150].map(r=>`<rect x="-4" y="-128" width="8" height="256" fill="#ffd60a" opacity=".35" transform="rotate(${r})"/>`).join('')}<rect x="-20" y="-112" width="40" height="224" rx="8" fill="${W}"/><rect x="-78" y="-60" width="156" height="40" rx="8" fill="${W}"/>`,
+ dove:a=>`<circle r="118" fill="#ffd60a" opacity=".2"/><path d="M-110 10 C-60 -40 -10 -30 20 -10 C40 -60 90 -90 130 -80 C100 -60 80 -30 70 0 C60 50 10 80 -40 70 L-90 100 L-70 55 C-95 50 -110 30 -110 10Z" fill="${W}"/><circle cx="-60" cy="0" r="7" fill="${a}"/><path d="M-110 10 L-135 18 L-108 24Z" fill="#ffd60a"/>`,
  play:a=>`<rect x="-120" y="-85" width="240" height="170" rx="30" fill="${W}"/><path d="M-30 -45 L55 0 L-30 45Z" fill="${a}"/>`
 };
 
@@ -404,7 +451,129 @@ const hit=(c,words)=>{const h=norm([c.t,c.p,c.cat,c.d,c.tags,c.cv].join(' '));co
 const STAT={quero:'Quero fazer',fazendo:'Fazendo',feito:'Concluído'};
 let mine={};try{mine=JSON.parse(localStorage.getItem('aulalivre.mine3')||'{}')}catch(e){}
 const st={q:'',cat:'Tudo',view:'home',lang:'PT',lvl:'',cert:false,tab:'todos'};
-const save=()=>{try{localStorage.setItem('aulalivre.mine3',JSON.stringify(mine))}catch(e){}};
+// Progresso de cada curso: n = anotação de onde parou, a = quando abriu por último, u = quando mudou.
+let prog={};try{prog=JSON.parse(localStorage.getItem('aulalivre.prog1')||'{}')}catch(e){}
+const save=()=>{try{localStorage.setItem('aulalivre.mine3',JSON.stringify(mine));localStorage.setItem('aulalivre.prog1',JSON.stringify(prog))}catch(e){}};
+
+// Login com e-mail e senha (Supabase). Enquanto url e chave estiverem vazios, a lista fica só neste aparelho.
+// Como ligar: projetos/aula-livre/servidor/LEIA-ME.md. A chave é a "publishable" (pode ficar pública).
+const NUVEM={url:'https://gqkjbumdveberhdcpoku.supabase.co',chave:'sb_publishable_cxkYDKn4kc3DQqhki5XUfg_jiJMKVUv'};
+const nuvem={sb:null,user:null,aluno:null};
+const ts=x=>Date.parse(x||'')||0;
+async function ligarNuvem(){
+ if(!NUVEM.url||!NUVEM.chave)return;
+ try{
+  const {createClient}=await import('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm');
+  nuvem.sb=createClient(NUVEM.url,NUVEM.chave);
+  nuvem.sb.auth.onAuthStateChange((ev,ses)=>{
+   const u=ses?.user||null,mudou=(u&&u.id)!==(nuvem.user&&nuvem.user.id);nuvem.user=u;
+   if(ev==='PASSWORD_RECOVERY')setTimeout(()=>conta('nova'),0);
+   if(mudou){if(u)setTimeout(puxar,0);else nuvem.aluno=null;acctBtn();draw()}
+  });
+ }catch(e){nuvem.sb=null}
+}
+async function puxar(){
+ const [{data,error},al]=await Promise.all([nuvem.sb.from('progresso').select('curso_id,situacao,anotacao,aberto_em,atualizado_em'),nuvem.sb.from('alunos').select('nome,lembretes').maybeSingle()]);
+ if(al&&al.data){nuvem.aluno=al.data;acctBtn()}
+ if(error)return;
+ const rem={};data.forEach(r=>rem[r.curso_id]=r);
+ Object.keys(mine).forEach(id=>{const r=rem[id];if(!r||ts((prog[id]||{}).u)>ts(r.atualizado_em))subir(id)});
+ data.forEach(r=>{const p=prog[r.curso_id]||{};if(!mine[r.curso_id]||ts(p.u)<ts(r.atualizado_em)){mine[r.curso_id]=r.situacao;prog[r.curso_id]={n:r.anotacao,a:r.aberto_em,u:r.atualizado_em}}});
+ save();draw();
+}
+function subir(id){
+ if(!nuvem.sb||!nuvem.user)return;
+ const c=C.find(x=>x.id===id);if(!c)return;
+ if(!mine[id]){nuvem.sb.from('progresso').delete().eq('curso_id',id).then(()=>{});return}
+ const p=prog[id]||{},agora=new Date().toISOString();
+ nuvem.sb.from('progresso').upsert({curso_id:id,curso_titulo:c.t.slice(0,160),curso_link:c.url,situacao:mine[id],anotacao:(p.n||'').slice(0,300),aberto_em:p.a||agora,atualizado_em:p.u||agora},{onConflict:'user_id,curso_id'}).then(()=>{});
+}
+// Toda mudança na lista passa por aqui: situação (sit), anotação (nota) ou "abri o curso" (abriu).
+const espera={};
+function mexe(id,o){
+ const p=prog[id]=prog[id]||{},agora=new Date().toISOString();
+ if('sit' in o){if(o.sit)mine[id]=o.sit;else delete mine[id];p.a=agora}
+ if('nota' in o)p.n=String(o.nota).slice(0,300);
+ if(o.abriu)p.a=agora;
+ p.u=agora;if(!mine[id])delete prog[id];
+ save();clearTimeout(espera[id]);
+ if('nota' in o&&!('sit' in o))espera[id]=setTimeout(()=>subir(id),900);else subir(id);
+}
+const faz=()=>C.filter(c=>mine[c.id]==='fazendo').sort((a,b)=>ts((prog[b.id]||{}).a)-ts((prog[a.id]||{}).a));
+const ha=x=>{const d=Math.floor((Date.now()-ts(x))/864e5);return !ts(x)?'':d<1?'hoje':d===1?'ontem':`há ${d} dias`};
+function contHtml(list){return `<div class="cont">${list.map(c=>{const p=prog[c.id]||{};return `<article><div><h3>${esc(c.t)}</h3><p>${esc(c.p)}${p.a?` · aberto ${ha(p.a)}`:''}</p>${p.n?`<p class="q">Você anotou: “${esc(p.n)}”</p>`:''}</div><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn" style="background:var(--bg);border:1px solid var(--line)" data-open="${c.id}">Anotar</button><a class="btn a" href="${esc(c.url)}" target="_blank" rel="noopener" data-go="${c.id}">Continuar</a></div></article>`}).join('')}</div>`}
+function syncHtml(){
+ if(nuvem.user)return `<div class="sync"><span><b>Sua lista está salva na sua conta.</b> Abra em qualquer aparelho com seu e-mail e senha.</span></div>`;
+ return `<div class="sync"><span><b>Sua lista está salva só neste aparelho.</b> Crie uma conta grátis para ver em qualquer lugar e receber um lembrete quando ficar 2 dias sem estudar.</span><button class="btn a" data-conta="criar">Criar conta</button></div>`;
+}
+const primeiro=()=>{const n=(nuvem.aluno&&nuvem.aluno.nome||'').trim().split(/\s+/)[0];return n||''};
+function acctBtn(){
+ const b=$('acct');if(!b)return;
+ if(nuvem.user){const n=primeiro(),l=(n||nuvem.user.email||'?')[0].toUpperCase();b.innerHTML=`<i class="av" aria-hidden="true">${esc(l)}</i><span>${esc(n||'Minha conta')}</span>`;b.setAttribute('aria-label','Minha conta')}
+ else{b.innerHTML=b.dataset.ini||b.innerHTML;b.setAttribute('aria-label','Entrar ou criar conta')}
+}
+function abreDlg(){const d=$('dlg');if(!d.open){try{d.showModal()}catch(e){d.setAttribute('open','')}}}
+const erroTxt=e=>{const m=String(e&&e.message||e||'');return /invalid login/i.test(m)?'E-mail ou senha errados.':/not confirmed/i.test(m)?'Falta confirmar o e-mail: abra o link que mandamos para você.':/already registered|already exists/i.test(m)?'Esse e-mail já tem conta. Entre ou use “Esqueci minha senha”.':/password/i.test(m)&&/(weak|short|least|characters)/i.test(m)?'Senha fraca: use pelo menos 8 letras e números.':/rate|too many|seconds/i.test(m)?'Muitas tentativas. Espere um minuto e tente de novo.':/email/i.test(m)&&/invalid/i.test(m)?'Esse e-mail parece errado. Confira e tente de novo.':'Não deu certo agora. Confira sua internet e tente de novo.'};
+function conta(modo,aviso){
+ const top='<button class="x" data-close aria-label="Fechar">×</button><div class="db dbx">';
+ const campo=(n,l,t,ac,extra)=>`<label>${l}<input name="${n}" type="${t}" autocomplete="${ac}" ${extra||''}></label>`;
+ let h;
+ if(!nuvem.sb&&!nuvem.user){
+  h=`<h2 id="dTitle">Login chegando</h2><p class="pv">Em breve você vai poder criar uma conta grátis com e-mail e senha.</p><p>Com a conta, sua lista e suas anotações de onde parou ficam salvas em qualquer aparelho, e você pode receber um e-mail quando ficar 2 dias sem estudar um curso que está fazendo.</p><p>Por enquanto, sua lista fica salva neste aparelho.</p><button class="btn a" data-close data-vermine>Ver minha lista</button>`;
+ }else if(modo==='conta'&&nuvem.user){
+  const a=nuvem.aluno||{};
+  h=`<h2 id="dTitle">${primeiro()?'Oi, '+esc(primeiro())+'!':'Minha conta'}</h2><p class="pv">${esc(nuvem.user.email||'')}</p>
+  <label class="ck2"><input type="checkbox" id="lemb" ${a.lembretes?'checked':''}><span>Me mande um e-mail quando eu ficar 2 dias sem estudar um curso que estou fazendo.</span></label>
+  <p class="msg ok" id="cmsg" role="status"></p>
+  <div class="dact"><button class="btn a" data-close data-vermine>Ver minha lista</button><button class="btn" style="background:var(--soft)" data-sair>Sair da conta</button></div>
+  <p class="alt"><a href="privacidade.html" target="_blank" rel="noopener">Privacidade</a> · <button class="lk" data-apagar>Apagar minha conta</button></p>`;
+ }else if(modo==='criar'){
+  h=`<h2 id="dTitle">Criar conta grátis</h2><p class="pv">Guarde seus cursos e onde parou, em qualquer aparelho.</p>
+  <form class="fm" data-form="criar" novalidate>${campo('nome','Seu nome','text','given-name','maxlength="60"')}${campo('email','E-mail','email','email','required')}${campo('senha','Senha (pelo menos 8 letras e números)','password','new-password','required minlength="8"')}
+  <label class="ck"><input type="checkbox" name="lembretes"><span>Quero receber um e-mail quando ficar 2 dias sem estudar um curso que estou fazendo.</span></label>
+  <p class="note">Ao criar a conta, você aceita a <a href="privacidade.html" target="_blank" rel="noopener">política de privacidade</a>. Não vendemos nem passamos seu e-mail para ninguém.</p>
+  <p class="msg" role="alert"></p><button class="btn a" type="submit">Criar conta</button></form>
+  <p class="alt">Já tem conta? <button class="lk" data-conta="entrar">Entrar</button></p>`;
+ }else if(modo==='esqueci'){
+  h=`<h2 id="dTitle">Esqueci minha senha</h2><p class="pv">Mandamos um link para você criar uma senha nova.</p>
+  <form class="fm" data-form="esqueci" novalidate>${campo('email','E-mail da conta','email','email','required')}<p class="msg" role="alert"></p><button class="btn a" type="submit">Mandar link</button></form>
+  <p class="alt"><button class="lk" data-conta="entrar">Voltar para entrar</button></p>`;
+ }else if(modo==='nova'){
+  h=`<h2 id="dTitle">Criar senha nova</h2><form class="fm" data-form="nova" novalidate>${campo('senha','Senha nova (pelo menos 8 letras e números)','password','new-password','required minlength="8"')}<p class="msg" role="alert"></p><button class="btn a" type="submit">Salvar senha</button></form>`;
+ }else{
+  h=`<h2 id="dTitle">Entrar</h2><p class="pv">Veja seus cursos e onde parou, em qualquer aparelho.</p>
+  <form class="fm" data-form="entrar" novalidate>${campo('email','E-mail','email','email','required')}${campo('senha','Senha','password','current-password','required')}<p class="msg" role="alert"></p><button class="btn a" type="submit">Entrar</button></form>
+  <p class="alt"><button class="lk" data-conta="esqueci">Esqueci minha senha</button> · Não tem conta? <button class="lk" data-conta="criar">Criar conta grátis</button></p>`;
+ }
+ $('dBody').innerHTML=top+h+'</div>';abreDlg();
+ if(aviso){const m=$('dBody').querySelector('.msg');if(m){m.textContent=aviso;m.classList.add('ok')}}
+ const f=$('dBody').querySelector('input');if(f)f.focus();
+}
+async function enviaConta(f){
+ const tipo=f.dataset.form,v=Object.fromEntries(new FormData(f)),msg=f.querySelector('.msg'),bt=f.querySelector('[type=submit]');
+ const diz=(t,ok)=>{msg.textContent=t;msg.classList.toggle('ok',!!ok)};
+ const email=String(v.email||'').trim().toLowerCase(),senha=String(v.senha||'');
+ if('email' in v&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email))return diz('Escreva um e-mail válido, como nome@gmail.com.');
+ if(tipo!=='entrar'&&'senha' in v&&senha.length<8)return diz('A senha precisa ter pelo menos 8 letras e números.');
+ if(tipo==='entrar'&&!senha)return diz('Escreva sua senha.');
+ bt.disabled=true;const txt=bt.textContent;bt.textContent='Aguarde...';
+ const volta=location.origin+location.pathname;
+ try{
+  const A=nuvem.sb.auth;let r;
+  if(tipo==='entrar'){r=await A.signInWithPassword({email,password:senha});if(r.error)throw r.error;$('dlg').close();go('mine')}
+  else if(tipo==='criar'){r=await A.signUp({email,password:senha,options:{emailRedirectTo:volta,data:{nome:String(v.nome||'').trim().slice(0,60),lembretes:!!v.lembretes}}});if(r.error)throw r.error;
+   if(r.data.user&&r.data.user.identities&&!r.data.user.identities.length)throw new Error('already registered');
+   if(r.data.session){$('dlg').close();go('mine')}else{f.outerHTML=`<p class="msg ok" role="status">Pronto! Mandamos um e-mail para ${esc(email)}. Abra o link dele para ativar sua conta e depois entre aqui.</p><button class="btn a" data-conta="entrar" style="width:100%">Entrar</button>`;return}}
+  else if(tipo==='esqueci'){r=await A.resetPasswordForEmail(email,{redirectTo:volta});if(r.error)throw r.error;diz('Se esse e-mail tiver conta, o link chega em alguns minutos. Veja também a caixa de spam.',true)}
+  else if(tipo==='nova'){r=await A.updateUser({password:senha});if(r.error)throw r.error;conta('conta')}
+ }catch(e){diz(erroTxt(e))}
+ if(bt.isConnected){bt.disabled=false;bt.textContent=txt}
+}
+async function sairLembretes(t){
+ let ok=false;
+ try{const r=await fetch(NUVEM.url+'/rest/v1/rpc/sair_dos_lembretes',{method:'POST',headers:{apikey:NUVEM.chave,'Content-Type':'application/json'},body:JSON.stringify({t})});ok=r.ok&&(await r.json())===true}catch(e){}
+ $('dBody').innerHTML=`<button class="x" data-close aria-label="Fechar">×</button><div class="db dbx"><h2 id="dTitle">${ok?'Pronto, sem mais lembretes':'Não encontramos esse link'}</h2><p>${ok?'Você não vai mais receber e-mails de lembrete. Se mudar de ideia, ligue de novo em “Minha conta”.':'O link pode estar incompleto. Entre na sua conta e desligue os lembretes em “Minha conta”.'}</p><button class="btn a" data-close>Continuar no Cursolândia</button></div>`;abreDlg();
+}
 const icon={prev:'<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg>',next:'<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg>',heart:'<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.6-7 10-7 10z" stroke="currentColor" stroke-width="2" fill="none"/></svg>'};
 const catName=k=>k==='ENEM'?'ENEM e vestibular':k==='Indústria'?'Indústria e petróleo':k==='Faculdade'?'Faculdade e educação':k==='Concursos'?'Concursos públicos':k;
 
@@ -447,7 +616,8 @@ function draw(){
  const m=$('main');
  if(st.view==='home'){
   const pt=C.filter(c=>c.lang==='PT');
-  m.innerHTML=
+  const fz=faz();
+  m.innerHTML=(fz.length?`<section class="sec"><div class="sh"><div><h2>Continue de onde parou</h2><p>Os cursos que você está fazendo.</p></div></div>${contHtml(fz.slice(0,3))}</section>`:'')+
    row('Em alta no Brasil','Áreas com mais procura e vagas em 2026: tecnologia, saúde, indústria, concursos e agro.',pt.filter(c=>c.hot),'hot','#ff8a1f')+
    `<section class="sec qzcta"><div><h2>Não sabe o que estudar?</h2><p>Responda 4 perguntas e veja carreiras que combinam com você, o que cada uma faz, como começar e quanto paga.</p></div><button class="btn y" data-quiz>Fazer o quiz</button></section>`+
    `<section class="sec"><div class="sh"><div><h2>Escolha uma área</h2><p>Do ENEM ao petróleo e gás, tudo de graça.</p></div></div><div class="areas">${Object.keys(AREA).filter(k=>C.some(c=>c.cat===k)).map(tile).join('')}</div></section>`+
@@ -461,10 +631,12 @@ function draw(){
   const ids=Object.keys(mine).filter(i=>C.some(c=>c.id===i)),cnt=k=>ids.filter(i=>mine[i]===k).length;
   const done=cnt('feito'),pct=ids.length?Math.round(done/ids.length*100):0;
   const list=C.filter(c=>mine[c.id]&&(st.tab==='todos'||mine[c.id]===st.tab));
+  const fz=faz();
   m.innerHTML=`<div class="res">Minha lista</div>
+   ${fz.length&&st.tab!=='feito'&&st.tab!=='quero'?`<h2 style="font-size:20px;margin:6px 0 10px">Continue de onde parou</h2>${contHtml(fz)}`:''}
    ${ids.length?`<div class="prog" role="img" aria-label="${pct}% concluído"><i style="width:${pct}%"></i></div><p style="margin:0;color:var(--mute)">${done} de ${ids.length} concluídos</p>`:''}
    <div class="mytabs">${[['todos','Todos',ids.length],...Object.entries(STAT).map(([k,v])=>[k,v,cnt(k)])].map(([k,v,n])=>`<button data-tab="${k}" aria-pressed="${st.tab===k}">${v}<b>${n}</b></button>`).join('')}</div>
-   ${list.length?`<div class="grid">${list.map(card).join('')}</div>`:`<div class="empty">${ids.length?'Nenhum curso nesta situação ainda.':'Sua lista está vazia. Toque no coração de um curso para guardar aqui e acompanhar seu progresso.'}</div>`}`;
+   ${list.length?`<div class="grid">${list.map(card).join('')}</div>`:`<div class="empty">${ids.length?'Nenhum curso nesta situação ainda.':'Sua lista está vazia. Toque no coração de um curso para guardar aqui e acompanhar seu progresso.'}</div>`}${syncHtml()}`;
   return;
  }
  const words=norm(st.q).split(/\s+/).filter(Boolean);
@@ -485,9 +657,10 @@ function openCourse(id){
  <div class="db"><div class="chips"><span class="chip f">Grátis</span>${c.cert==='sim'?'<span class="chip c">Certificado grátis</span>':c.cert==='pago'?'<span class="chip">Certificado pago</span>':''}${c.hot?'<span class="chip h">Em alta</span>':''}</div>
  <h2 id="dTitle">${esc(c.t)}</h2><p class="pv">${esc(c.p)}</p><p>${esc(c.d)}</p>
  <div class="facts"><div><span>Área</span><b>${esc(catName(c.cat))}</b></div><div><span>Nível</span><b>${esc(c.lvl)}</b></div><div><span>Idioma</span><b>${c.lang==='PT'?'Português':'Inglês'}</b></div><div><span>Formato</span><b>${esc(c.fmt[0].toUpperCase()+c.fmt.slice(1))}</b></div></div>
- <div class="dact"><a class="btn a" href="${esc(c.url)}" target="_blank" rel="noopener">Começar curso grátis</a>
+ <div class="dact"><a class="btn a" href="${esc(c.url)}" target="_blank" rel="noopener" data-go="${c.id}">${s==='fazendo'?'Continuar curso':'Começar curso grátis'}</a>
  <select data-st="${c.id}" aria-label="Situação na minha lista"><option value="">Não está na minha lista</option>${Object.entries(STAT).map(([k,v])=>`<option value="${k}"${s===k?' selected':''}>${v}</option>`).join('')}</select></div>
- <p class="note">O curso abre no site de ${esc(c.p)}.${c.p.includes('YouTube')?' O link leva às playlists do canal: escolha o curso lá.':''}${c.fmt==='presencial'?' As vagas abrem por edital: confira se há inscrições abertas na sua cidade.':''}</p></div>`;
+ <p class="note">O curso abre no site de ${esc(c.p)}.${c.p.includes('YouTube')?' O link leva às playlists do canal: escolha o curso lá.':''}${c.fmt==='presencial'?' As vagas abrem por edital: confira se há inscrições abertas na sua cidade.':''}</p>
+ <label class="nota">Onde eu parei <small>Só você vê. Ex.: parei na aula 7 do módulo 2.</small><textarea data-nota="${c.id}" maxlength="300" rows="2">${esc((prog[c.id]||{}).n||'')}</textarea></label>${(prog[c.id]||{}).a?`<p class="note">Você abriu este curso ${ha(prog[c.id].a)}.</p>`:''}</div>`;
  const d=$('dlg');if(!d.open){try{d.showModal()}catch(e){d.setAttribute('open','')}}
 }
 
@@ -497,13 +670,24 @@ $('f').addEventListener('submit',e=>{e.preventDefault();st.q=$('q').value.trim()
 $('q').addEventListener('input',()=>{st.q=$('q').value.trim();st.view=st.q?'list':(st.cat==='Tudo'?'home':'list');draw()});
 $('home').addEventListener('click',()=>{$('q').value='';go('home',{q:'',cat:'Tudo'})});
 $('tabMine').addEventListener('click',()=>go('mine'));
+$('acct').dataset.ini=$('acct').innerHTML;
+$('acct').addEventListener('click',()=>conta(nuvem.user?'conta':'entrar'));
+$('dlg').addEventListener('submit',e=>{const f=e.target.closest('[data-form]');if(f){e.preventDefault();enviaConta(f)}});
+document.addEventListener('input',e=>{const t=e.target.closest('[data-nota]');if(t){const id=t.dataset.nota;mexe(id,mine[id]?{nota:t.value}:{nota:t.value,sit:'fazendo'});const sel=$('dBody').querySelector('[data-st]');if(sel)sel.value=mine[id]||''}});
 $('goExplore').addEventListener('click',()=>go('list',{cat:'Tudo'}));
 $('goCert').addEventListener('click',()=>go('list',{cat:'Tudo',cert:true}));
 document.querySelectorAll('.qk button').forEach(b=>b.addEventListener('click',()=>search(b.dataset.q)));
 $('dlg').addEventListener('click',e=>{if(e.target===$('dlg')||e.target.closest('[data-close]'))$('dlg').close()});
 document.addEventListener('click',e=>{
  const h=e.target.closest('[data-save]');
- if(h){e.stopPropagation();const id=h.dataset.save;if(mine[id])delete mine[id];else mine[id]='quero';save();draw();return}
+ if(h){e.stopPropagation();const id=h.dataset.save;mexe(id,{sit:mine[id]?'':'quero'});draw();return}
+ const gd=e.target.closest('[data-go]');
+ if(gd){const id=gd.dataset.go;mexe(id,mine[id]==='fazendo'||mine[id]==='feito'?{abriu:true}:{sit:'fazendo',abriu:true});const sel=$('dBody').querySelector('[data-st]');if(sel)sel.value=mine[id]||'';setTimeout(draw,0);return}
+ const ct=e.target.closest('[data-conta]');
+ if(ct){conta(ct.dataset.conta);return}
+ if(e.target.closest('[data-vermine]')){go('mine');return}
+ if(e.target.closest('[data-sair]')){if(nuvem.sb)nuvem.sb.auth.signOut().then(()=>{mine={};prog={};save();$('dlg').close();go('home')});return}
+ if(e.target.closest('[data-apagar]')){if(confirm('Apagar sua conta, sua lista e suas anotações? Isso não tem volta.'))nuvem.sb.rpc('apagar_minha_conta').then(r=>{if(r.error){alert(erroTxt(r.error));return}return nuvem.sb.auth.signOut().then(()=>{mine={};prog={};save();$('dlg').close();go('home')})});return}
  const s=e.target.closest('[data-scroll]');
  if(s){const r=$('row-'+s.dataset.scroll);r.scrollBy({left:r.clientWidth*.9*+s.dataset.dir,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});return}
  const c=e.target.closest('[data-cat]');
@@ -632,7 +816,8 @@ document.addEventListener('keydown',e=>{
 });
 document.addEventListener('change',e=>{
  const s=e.target.closest('[data-st]');
- if(s){if(s.value)mine[s.dataset.st]=s.value;else delete mine[s.dataset.st];save();draw();return}
+ if(s){mexe(s.dataset.st,{sit:s.value});draw();return}
+ if(e.target.id==='lemb'&&nuvem.user){const v=e.target.checked,m=$('cmsg');nuvem.sb.from('alunos').update({lembretes:v}).eq('user_id',nuvem.user.id).then(r=>{if(r.error){e.target.checked=!v;m.textContent=erroTxt(r.error);return}nuvem.aluno=Object.assign(nuvem.aluno||{},{lembretes:v});m.textContent=v?'Lembretes ligados.':'Lembretes desligados.'});return}
  if(e.target.id==='fLang'){st.lang=e.target.value;draw()}
  if(e.target.id==='fLvl'){st.lvl=e.target.value;draw()}
  if(e.target.id==='fCert'){st.cert=e.target.checked;draw()}
@@ -645,6 +830,12 @@ window.AL={thumb,C};
 try{const P=new URLSearchParams(location.search),q=(P.get('q')||'').trim().slice(0,80),a=P.get('area');if(a&&CATS.includes(a))st.cat=a;if(q){st.q=q;$('q').value=q}if(st.q||st.cat!=='Tudo')st.view='list'}catch(e){}
 $('stack').innerHTML=[pick('Autonomia e Renda Petrobras'),pick('Matemática para o ENEM'),pick('Cursos do Senado (ILB Saberes)')].map(c=>`<div class="k">${thumb(c,true)}<div>${esc(c.t)}<small>${esc(c.p)}</small></div></div>`).join('');
 draw();
+ligarNuvem();
+try{const P=new URLSearchParams(location.search),cid=P.get('curso'),sair=P.get('sair');
+ if(cid||sair){const u=new URL(location.href);u.searchParams.delete('curso');u.searchParams.delete('sair');history.replaceState(null,'',u)}
+ if(cid&&C.some(c=>c.id===cid))openCourse(cid);
+ else if(sair&&/^[0-9a-f-]{36}$/i.test(sair)&&NUVEM.url)sairLembretes(sair);
+}catch(e){}
 }
 </script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
